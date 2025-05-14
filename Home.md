@@ -1,1 +1,1 @@
-Welcome to the web-bench wiki!
+* [Project Contribution](https://github.com/bytedance/web-bench/wiki/Project-Contribution)
