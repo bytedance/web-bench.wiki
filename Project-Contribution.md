@@ -42,11 +42,11 @@ https://github.com/user-attachments/assets/17234e30-cb0c-4e23-9b8d-5596ee07a18b
 Paper "[Appendix D: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
 
 # Project Design Guide
-1. 规划好 Project 初态和终态，以及过程中的几个重点状态
-2. 有时很难一步设计到位，可以先尝试 1 task、3 tasks、5 tasks 看看效果，再回到上一步
-3. readme.md，用作 Project Design Doc，建议包含：技术背景介绍、项目背景介绍、[Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)（见[下文](#tasks-design-guide)）、Reference（见[下文](#reference-structure)） 等；参考 [DOM readme](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md)
+1. Plan the initial and final states of the project, as well as several key intermediate states.
+2. Sometimes it’s difficult to design everything in one step — you can first try 1 task, 3 tasks, or 5 tasks, and then go back to the previous step.
+3. Use `readme.md` as the Project Design Document. It is recommended to include: technical background, project background, [Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage) and [Reference](#reference-structure). Refer to the [DOM readme](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md) for an example.
 
-设计业务方向的 project 建议优先参考 `projects/svg-chart`，`projects/chart`（依赖 `svg-chart`），`projects/table`。
+For projects focused on business, we recommend referencing: `projects/svg-chart`, `projects/chart` (which depends on `projects/svg-chart`), `projects/table`.
 
 可能对 LLM 有挑战的方向：
 1. 多文件会比单文件对 LLM 更具挑战性，已经在多个 project 中有类似经验
@@ -57,7 +57,7 @@ Paper "[Appendix D: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
 ## Tasks Design Guide
 ![benchmark-construction](https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e)
 
-1. 覆盖率
+1. Feature Coverage
     1. Standard 或 Framework：有较高的核心能力覆盖率，参考 [DOM Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)
     2. 业务场景：优先覆盖高频使用场景，有一定比例的进阶功能
 2. 20 tasks，由易到难，难度分布参考（不需要严格遵守，仅参考）：
