@@ -48,20 +48,20 @@ Paper "[Appendix D: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
 
 For projects focused on business, we recommend referencing: `projects/svg-chart`, `projects/chart` (which depends on `projects/svg-chart`), `projects/table`.
 
-可能对 LLM 有挑战的方向：
-1. 多文件会比单文件对 LLM 更具挑战性，已经在多个 project 中有类似经验
-2. 单个 task 细节更多，特性更丰富，挑战更大
-3. 多个 task 之间有逻辑关联
-4. 数值计算相关
+Directions that may be more challenging for LLMs:
+1. Multi-file projects tend to be more challenging than single-file ones — we’ve seen this in multiple existing projects.
+2. Single tasks with more detailed and feature-rich requirements pose greater difficulty.
+3. Logical dependencies between multiple tasks increase complexity.
+4. Tasks involving numerical computation can be particularly challenging.
 
 ## Tasks Design Guide
-![benchmark-construction](https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e)
+<img width="500" src="https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e" alt="benchmark-construction" />
 
 1. Feature Coverage
-    1. Standard 或 Framework：有较高的核心能力覆盖率，参考 [DOM Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)
-    2. 业务场景：优先覆盖高频使用场景，有一定比例的进阶功能
-2. 20 tasks，由易到难，难度分布参考（不需要严格遵守，仅参考）：
-    1. 1-5 easy，使用 rush eval  see [doc](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up). 通过以下模型的验证
+    1. Standard or Framework: Aim for a high level of core capability coverage. Refer to the [DOM Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage) as an example.
+    2. Business Scenarios: Prioritize frequently used scenarios, while including a proportion of advanced features.
+2. The 20 tasks should be arranged from easy to difficult. The difficulty distribution is for reference only (not strict):
+    1. Task 1-5, Easy. Use `rush eval` to validate with the following models. see [doc](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up).
         ```json5
         "models": [
           "claude-3-5-sonnet-20241022",
@@ -69,10 +69,13 @@ For projects focused on business, we recommend referencing: `projects/svg-chart`
           "deepseek/deepseek-chat"
         ]
         ```
-    2. 6-10 moderate，可以使用以上模型验证可行性，通过与否都可以
-    3. 11-20 challenging，尽量是当前最优 llm 也具有挑战性（不一定每次都能成功）
-3. 完成 tasks 后用 LLM 校验下英文语法、语句精简、有无逻辑漏洞 等
-4. 提交 MR 时需要提供 report（eval-xxx）zip 包
+    2. Tasks 6–10: Moderate. You can use the above models to verify feasibility; both success and failure are acceptable.
+    3. Tasks 11–20: Challenging. These should ideally be difficult even for the current top-performing LLMs (i.e., not guaranteed to succeed every time).
+3. After completing the tasks, use an LLM to validate:
+    * English grammar
+    * Sentence clarity and conciseness
+    * Logical consistency or potential issues
+4. When submitting an PR (Pull Request) to `dev/vx.0.0` branch, you must include a [calibrate report](https://arxiv.org/html/2505.07473v1#A4).
 
 ### Task Data Structure
 ```jsonl
@@ -95,18 +98,18 @@ Support [JSONL](https://github.com/bytedance/web-bench/blob/main/projects/dom/ta
 1. `src/` stores latest codes for all tasks
 
 ## Reference Structure
-这里不只是说怎么写参考，更关键是从这些参考中获取知识栈，确保写出的 Project 能覆盖核心能力。参考 Paper "[2.2  Standard and Framework](https://arxiv.org/html/2505.07473v1#S2.SS2)"
+This section is about extracting the underlying knowledge stack from those references to ensure that the designed project effectively covers core capabilities. Refer to Paper "[Section 2.2  Standard and Framework](https://arxiv.org/html/2505.07473v1#S2.SS2)" for guidance.
 
-专项技术
-1. 协议原本：来自 W3C、WHATWG、ECMA 等
-2. MDN：Reference 文档、Usage/Tutorial
-3. 知名三方 Tutorial，独立站点（如 css-tricks）或 Github repo
+Standards
+1. Specifications: From official sources such as W3C, WHATWG, ECMA, etc.
+1. MDN: Reference documentation, demos, tutorials
+1. Well-known third-party tutorials: Independent sites (e.g., CSS-Tricks) or GitHub repositories
 
-框架
-1. 框架的官方 tutorial
-2. 官方推荐的用户案例
-3. 知名三方案例
+Frameworks
+1. Official tutorials of the framework
+1. Officially recommended use cases
+1. Well-known third-party demos
 
-业务场景
-1. 该场景代表性产品
-2. 核心技术框架
+Business Scenarios
+1. Representative products for the given scenario
+1. Core technology stack or frameworks used
