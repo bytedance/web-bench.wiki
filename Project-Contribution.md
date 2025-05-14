@@ -34,8 +34,9 @@ npm t # should be passed
 2. [Write codes](#codes-solution-design-guide)
 3. [Write tests](#tests-design-guide)
 
-
 Video: prepare - write task - write tests - write codes (solution)
+
+https://github.com/user-attachments/assets/fcec03aa-d0f9-43db-941e-4df22c37a578
 
 ## 3. Calibrate Project
 Paper "[Appendix D Appendix: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
