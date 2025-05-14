@@ -34,14 +34,9 @@ npm t # should be passed
 2. [Write codes](#codes-solution-design-guide)
 3. [Write tests](#tests-design-guide)
 
-Video: prepare - write task - write tests - write codes (solution)
+Video: prepare - write a task - write tests - write codes.
 
-
-<video controls width="600">
-  <source src="https://cdn.jsdelivr.net/gh/valentinarosas/videocdn/Ferris%20rig.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
-
+https://github.com/user-attachments/assets/17234e30-cb0c-4e23-9b8d-5596ee07a18b
 
 ## 3. Calibrate Project
 Paper "[Appendix D: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
