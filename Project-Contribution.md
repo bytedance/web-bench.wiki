@@ -34,7 +34,7 @@ npm t # should be passed
 2. [Write codes](#codes-solution-design-guide)
 3. [Write tests](#tests-design-guide)
 
-TODO Video
+
 Video: prepare - write task - write tests - write codes (solution)
 
 ## 3. Calibrate Project
@@ -43,7 +43,7 @@ Paper "[Appendix D Appendix: Calibrate Project](https://arxiv.org/html/2505.0747
 # Project Design Guide
 1. 规划好 Project 初态和终态，以及过程中的几个重点状态
 2. 有时很难一步设计到位，可以先尝试 1 task、3 tasks、5 tasks 看看效果，再回到上一步
-3. readme.md，用作 Project Design Doc，建议包含：技术背景介绍、项目背景介绍、[Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)（见[下文](#)）、Reference（见[下文](#)） 等；参考 [DOM readme](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md)
+3. readme.md，用作 Project Design Doc，建议包含：技术背景介绍、项目背景介绍、[Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)（见[下文](#tasks-design-guide)）、Reference（见[下文](#reference-structure)） 等；参考 [DOM readme](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md)
 
 设计业务方向的 project 建议优先参考 `projects/svg-chart`，`projects/chart`（依赖 `svg-chart`），`projects/table`。
 
@@ -54,7 +54,8 @@ Paper "[Appendix D Appendix: Calibrate Project](https://arxiv.org/html/2505.0747
 4. 数值计算相关
 
 ## Tasks Design Guide
-https://bytedance.larkoffice.com/sync/RCgvd5OlQsAUByb0Zgnc8IXAnTd
+![benchmark-construction](https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e)
+
 1. 覆盖率
   1. Standard 或 Framework：有较高的核心能力覆盖率，参考 [DOM Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)
   2. 业务场景：优先覆盖高频使用场景，有一定比例的进阶功能
