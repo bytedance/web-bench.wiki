@@ -36,10 +36,12 @@ npm t # should be passed
 
 Video: prepare - write task - write tests - write codes (solution)
 
-https://github.com/user-attachments/assets/fcec03aa-d0f9-43db-941e-4df22c37a578
+![](https://cdn.jsdelivr.net/gh/bytedance/flowgram.ai/apps/docs/src/public/fixed-layout/fixed-layout-demo.gif)
+
+
 
 ## 3. Calibrate Project
-Paper "[Appendix D Appendix: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
+Paper "[Appendix D: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
 
 # Project Design Guide
 1. 规划好 Project 初态和终态，以及过程中的几个重点状态
@@ -95,13 +97,12 @@ Support [JSONL](https://github.com/bytedance/web-bench/blob/main/projects/dom/ta
 1. `src/` stores latest codes for all tasks
 
 ## Reference Structure
-这里不只是说怎么写参考，更关键是从这些参考中获取知识栈，确保写出的 Project 能覆盖核心能力。
+这里不只是说怎么写参考，更关键是从这些参考中获取知识栈，确保写出的 Project 能覆盖核心能力。参考 Paper "[2.2  Standard and Framework](https://arxiv.org/html/2505.07473v1#S2.SS2)"
 
 专项技术
 1. 协议原本：来自 W3C、WHATWG、ECMA 等
 2. MDN：Reference 文档、Usage/Tutorial
 3. 知名三方 Tutorial，独立站点（如 css-tricks）或 Github repo
-详见 Paper "2.2  Standard and Framework"
 
 框架
 1. 框架的官方 tutorial
