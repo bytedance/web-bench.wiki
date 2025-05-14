@@ -58,17 +58,19 @@ Paper "[Appendix D Appendix: Calibrate Project](https://arxiv.org/html/2505.0747
 ![benchmark-construction](https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e)
 
 1. 覆盖率
-  1. Standard 或 Framework：有较高的核心能力覆盖率，参考 [DOM Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)
-  2. 业务场景：优先覆盖高频使用场景，有一定比例的进阶功能
+    1. Standard 或 Framework：有较高的核心能力覆盖率，参考 [DOM Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage)
+    2. 业务场景：优先覆盖高频使用场景，有一定比例的进阶功能
 2. 20 tasks，由易到难，难度分布参考（不需要严格遵守，仅参考）：
-  1. 1-5 easy，使用 rush eval  see [doc](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up). 通过以下模型的验证
-"models": [
-    "claude-3-5-sonnet-20241022",
-    "openai/gpt-4o",
-    "deepseek/deepseek-chat"
-  ]
-  2. 6-10 moderate，可以使用以上模型验证可行性，通过与否都可以
-  3. 11-20 challenging，尽量是当前最优 llm 也具有挑战性（不一定每次都能成功）
+    1. 1-5 easy，使用 rush eval  see [doc](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up). 通过以下模型的验证
+        ```json5
+        "models": [
+          "claude-3-5-sonnet-20241022",
+          "openai/gpt-4o",
+          "deepseek/deepseek-chat"
+        ]
+        ```
+    2. 6-10 moderate，可以使用以上模型验证可行性，通过与否都可以
+    3. 11-20 challenging，尽量是当前最优 llm 也具有挑战性（不一定每次都能成功）
 3. 完成 tasks 后用 LLM 校验下英文语法、语句精简、有无逻辑漏洞 等
 4. 提交 MR 时需要提供 report（eval-xxx）zip 包
 
