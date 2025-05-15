@@ -39,36 +39,52 @@ Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关
 
 TODO gifs
 
+
+
+
 ## 评估流程
 
-| Initial Task | Final Task |
-|--|--|
-| [图片] | [video] |
+以计算器项目为例：
 
-| Tasks & Tests | Evaluation Workflow |
-|--|--|
-| [图片] | [video] |
+### 初始状态
+<img width="500" src="https://github.com/user-attachments/assets/643eb157-f510-4865-901b-0c6202447fe5" alt="calculator-init" /> 
+
+### 最终状态
+人类写的代码，完成 20 tasks 之后：
+
+https://github.com/user-attachments/assets/28accfd5-b20c-438a-9345-d1f5963621a7
+
+### Tasks & Tests 
+<img width="500" src="https://github.com/user-attachments/assets/6c4dcd63-c386-42a6-b627-1cd2071e0306" alt="calculator-tasks-tests" />
+
+### 评估过程
+https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 
 ## 评估实验结果
 ### 基准 SOTA 间对比
 如下图，Web-Bench 在我们给定的 Web-Agent 上，Pass@1 SOTA（claude-3-7-sonnet-20250219-thinking）25.1%。 即使对比较新的基准也仍然具备明显的优势，如 SWE-bench Verified SOTA 65.4%，其增速很快一年前 (2024.4) 该值仅为 25.6%。HumanEval 和 MBPP 都进入饱和区。
-[图片]
+<img width="500" src="https://github.com/user-attachments/assets/6cd7254c-f0df-408a-94e9-3874d97d0184" alt="sotas" />
+
 
 ### LLM 间对比
 如下二图，“claude-3-7-sonnet-20250219-thinking” 在 Pass@1 和 Pass@2 上均取得了最高成绩（采用 Best-of-5 采样，全文一致）。
 - Pass@1 的分布：Claude 系列模型表现最佳，其次是 GPT、Doubao、DeepSeek、LLAMA、Gemini、Qwen 等。
 - Pass@2 的分布：Claude 系列模型同样表现最佳，其次是 Doubao、DeepSeek、GPT、Gemini、LLAMA、Mistral 等。
-[图片]
-[图片]
+
+<img width="500" src="https://github.com/user-attachments/assets/845d2cc4-e2e3-452d-ac6f-180ddc9c112f" alt="pass-1" />
+<img width="500" src="https://github.com/user-attachments/assets/f460ebb6-6ee2-4a30-a99c-e1f301dedd11" alt="pass-2" />
 
 各类 LLM 系列的 Pass@2 分布表明，更新的模型或参数规模更大的模型在 Web-Bench 中通常表现更好，这与广泛观察到的 Scaling Law 一致。
-[图片]
-[图片]
+
+<img width="500" src="https://github.com/user-attachments/assets/955f2d8d-09a6-407d-91af-b1ab11256fe5" alt="pass-2-series" />
+<img width="500" src="https://github.com/user-attachments/assets/7e4b0c9b-425f-44a9-9074-a0ffb1cd5b6c" alt="pass-2-series-2" />
+
 
 无论是 Pass@1 还是 Pass@2，闭源模型（图中以红色标识）仍然具有一定优势。
 - 闭源模型：平均 Pass@2 为 20.79%，而开源模型为 14.84%。
 - 闭源模型：平均 Pass@1 为 15.08%，而开源模型为 10.73%。
-[图片]
+<img width="500" src="https://github.com/user-attachments/assets/1452b056-d055-48b1-b0c6-8a6789e87a4e" alt="open-closed" />
+
 
 # 论文
 更进一步的分析和讨论可移步 https://arxiv.org/abs/2505.07473。
