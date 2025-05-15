@@ -41,6 +41,10 @@ https://github.com/user-attachments/assets/17234e30-cb0c-4e23-9b8d-5596ee07a18b
 ## 3. Calibrate Project
 Paper "[Appendix D: Calibrate Project](https://arxiv.org/html/2505.07473v1#A4)".
 
+## 4. Pull Request
+When submitting a Pull Request to `dev/vx.0.0` branch, you must include a calibration report from the previous step.
+
+
 # Project Design Guide
 1. Plan the initial and final states of the project, as well as several key intermediate states.
 2. Sometimes it’s difficult to design everything in one step — you can first try 1 task, 3 tasks, or 5 tasks, and then go back to the previous step.
@@ -75,7 +79,6 @@ Directions that may be more challenging for LLMs:
     * English grammar
     * Sentence clarity and conciseness
     * Logical consistency or potential issues
-4. When submitting an PR (Pull Request) to `dev/vx.0.0` branch, you must include a [calibrate report](https://arxiv.org/html/2505.07473v1#A4).
 
 ### Task Data Structure
 ```jsonl
