@@ -23,20 +23,19 @@ Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关
 
 目标：Dataset = 50 Projects * 20 Tasks/Project，Projects 覆盖核心前端标准、主流前端框架
 
-1. Dataset：Projects 合集，提供 Full Dataset，未来有需要可提供 Lite Dataset
-2. Project：Dataset 中的一项，是一个 Monorepo Package
-3. Task：含需求描述、E2E 测试用例；20 个有时序递进关系的 Task 组成一个 Project
+1. Dataset（数据集）：Projects 合集，提供 Full Dataset，未来有需要可提供 Lite Dataset
+2. Project（项目）：Dataset 中的一项，是一个 Monorepo Package
+3. Task（任务）：含需求描述、E2E 测试用例；20 个有时序递进关系的 Task 组成一个 Project
 
 ## 项目结构
 <img width="500" src="https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e" alt="benchmark-construction" />
 
 ## 校准项目
-引入了人工校准过程排除 tests、tasks 中的 bug。经过校准的 Project 成为 Stable Project，目前开源了 50 Stable Projects。
+引入了人工校准过程排除 tests、tasks 中的 bug。经过校准的项目成为“稳定项目”，目前开源了 50 个稳定项目。
 
-部分 Stable Projects 的标准解（人类写的代码）。从这些视频也能看出，这些 projects 仍然属于人类开发的大型项目中的某个模块，但即使如此对现有 LLM 来说，也足够有挑战。未来随着 LLM 能力的提升，Web-Bench 也应该适时升级。
+以下是部分稳定项目的标准解（人类写的代码）。从这些视频也能看出，这些项目仍然属于人类开发的大型项目中的某个模块，但即使如此对现有 LLM 来说，也足够有挑战。未来随着 LLM 能力的提升，Web-Bench 也应该适时升级。
 
 <img width="300" src="https://github.com/user-attachments/assets/e8faa9f8-afe3-478a-96d2-be9c2402af47" alt="survey" /> 
-
 
 
 ## 评估流程
