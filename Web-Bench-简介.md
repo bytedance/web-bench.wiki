@@ -1,6 +1,6 @@
 
 # Web-Bench 概要
-Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关成果已发表在 [arXiv](https://arxiv.org/abs/2505.07473)、[GitHub](https://github.com/bytedance/web-bench) 和 [HuggingFace](https://huggingface.co/datasets/bytedance-research/Web-Bench)。也发布了公开的 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)。
+新基准 Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关成果已发表在 [arXiv](https://arxiv.org/abs/2505.07473)、[GitHub](https://github.com/bytedance/web-bench) 和 [HuggingFace](https://huggingface.co/datasets/bytedance-research/Web-Bench)。也发布了公开的 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)。
 - 结构：50 个独立开发的真实 Web 项目 🌐；这些项目覆盖较常见的业务场景（购物/博客/表格/画板/小游戏/..），包括核心的 Web Standards（DOM/BOM/CSS/SVG/Canvas/EcmaScript/Typescript/..） 和常用的 Frameworks（React/Vue/Redux/Tailwind/Nextjs/Prisma/..）。
 - 评估实验：让各种 LLM 在我们开发的基准 Agent 上跑，并用 Playwright E2E cases 验证结果的正确性。LLM 一次通过率（Pass@1）最高也仅有 25.1%（claude-3-7-sonnet），即 LLM 平均能完成项目的前 5 步（总 20）；Pass@2（带着 error context 再运行一次） 最高仅 35.3%。 
 - 复杂度：以前端工程视角看，这些项目属于中低复杂度。显然 LLM Coding 在真实项目中还有很大的提升空间 💪🏻，做这件事的初衷也是希望结合前端的工程经验探索一套基准，为 LLM 编程这个细分领域添砖加瓦。
@@ -16,7 +16,7 @@ Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关
 
 # Web-Bench 论文简介
 
-## 论文中文摘要
+## 中文摘要
 > 大语言模型在编程领域的应用在快速迭代：从代码助手、发展到自主编程代理 、再到通过自然语言生成完整项目。早期的大模型代码基准主要关注代码生成的准确性，但这些基准逐渐饱和，对大模型的评价和引导作用在减弱，如 HumanEval Pass@1 已达到 99.4%，MBPP 94.2%。在解决基准饱和问题的各种尝试中，软件工程方向脱颖而出，但现存的软件工程基准的饱和度也在快速上升。为此，本文提出了一种新的基准 Web-Bench，包含 50 个项目，每个项目包含 20 个有时序依赖关系的任务，他们依次实现了项目的各个特性，逼真模拟了人类开发项目的过程。Web-Bench 在设计时考虑了如何覆盖 Web 应用开发所依赖的基础：Web Standards 和 Web Frameworks。由于它们的庞大规模和复杂度，以及设计项目的工程师具备 5-10 年开发经验，最终设计出来的项目对于人类资深工程师而言都具有一定的复杂度（单项目平均 4-8 小时完成）。在我们给定的基准 Agent（Web-Agent）上，SOTA（Claude 3.7 Sonnet）Pass@1 仅有 24.1%，显著优于 SWE-Bench 的值 65.4% (Verified) 和 33.8% (Full) 。最后讨论了在任何开发领域中，Standards 和 Frameworks 分别代表着基础知识和效率工具，LLM 需要面向 Standards 和 Frameworks 做训练数据的优化。
 
 ## 数据集结构
@@ -77,12 +77,12 @@ https://github.com/user-attachments/assets/28accfd5-b20c-438a-9345-d1f5963621a7
 https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 
 ## 评估实验结果
-### 基准 SOTA 间对比
+### 基准 SOTA 对比
 如下图，Web-Bench 在我们给定的 Web-Agent 上，Pass@1 SOTA（claude-3-7-sonnet-20250219-thinking）25.1%。 即使对比较新的基准也仍然具备明显的优势，如 SWE-bench Verified SOTA 65.4%，其增速很快一年前 (2024.4) 该值仅为 25.6%。HumanEval 和 MBPP 都进入饱和区。
 
 <img width="500" src="https://github.com/user-attachments/assets/6cd7254c-f0df-408a-94e9-3874d97d0184" alt="sotas" />
 
-### LLM 间对比
+### LLM 对比
 如下二图，“claude-3-7-sonnet-20250219-thinking” 在 Pass@1 和 Pass@2 上均取得了最高成绩（采用 Best-of-5 采样，全文一致）。
 - Pass@1 的分布：Claude 系列模型表现最佳，其次是 GPT、Doubao、DeepSeek、LLAMA、Gemini、Qwen 等。
 - Pass@2 的分布：Claude 系列模型同样表现最佳，其次是 Doubao、DeepSeek、GPT、Gemini、LLAMA、Mistral 等。
