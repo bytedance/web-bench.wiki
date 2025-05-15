@@ -33,10 +33,9 @@ Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关
 ## 校准项目
 引入了人工校准过程排除 tests、tasks 中的 bug。经过校准的 Project 成为 Stable Project，目前开源了 50 Stable Projects。
 
-部分 Stable Projects 的标准解（人类写的代码，非大模型生成）。从这些视频也能看出，这些 projects 仍然属于人类开发的大型项目中的某个模块，但即使如此对现有 LLM 来说，也足够有挑战。未来随着 LLM 能力的提升，Web-Bench 也应该适时升级。
+部分 Stable Projects 的标准解（人类写的代码）。从这些视频也能看出，这些 projects 仍然属于人类开发的大型项目中的某个模块，但即使如此对现有 LLM 来说，也足够有挑战。未来随着 LLM 能力的提升，Web-Bench 也应该适时升级。
 
-TODO gifs
-
+<img width="300" src="https://github.com/user-attachments/assets/e8faa9f8-afe3-478a-96d2-be9c2402af47" alt="survey" /> 
 
 
 
@@ -82,4 +81,4 @@ https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 <img width="500" src="https://github.com/user-attachments/assets/1452b056-d055-48b1-b0c6-8a6789e87a4e" alt="open-closed" />
 
 # 论文
-更进一步的分析和讨论可移步 https://arxiv.org/abs/2505.07473。
+更进一步的分析和讨论可移步 https://arxiv.org/abs/2505.07473
