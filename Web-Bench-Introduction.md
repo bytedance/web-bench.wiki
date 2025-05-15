@@ -99,5 +99,13 @@ https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 
 <img width="500" src="https://github.com/user-attachments/assets/1452b056-d055-48b1-b0c6-8a6789e87a4e" alt="open-closed" />
 
-# Paper
-更进一步的分析和讨论可移步 https://arxiv.org/abs/2505.07473
+## 更多
+更进一步的分析，如评估器（Evaluator）和基准 Agent 的工作细节，编码基准的发展方向讨论等可移步 Paper https://arxiv.org/abs/2505.07473 。
+
+# Web-Bench 使用
+- 评估 [LLM 或 Agent](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up)
+- 下载[数据集](https://huggingface.co/datasets/bytedance-research/Web-Bench)
+- 查看 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)
+
+# Web-Bench 贡献
+- [项目贡献指南](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B)
