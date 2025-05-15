@@ -16,18 +16,17 @@
 
 # Web-Bench 论文简介
 
-## 中文摘要
+## 摘要
 > 大语言模型在编程领域的应用在快速迭代：从代码助手、发展到自主编程代理 、再到通过自然语言生成完整项目。早期的大模型代码基准主要关注代码生成的准确性，但这些基准逐渐饱和，对大模型的评价和引导作用在减弱，如 HumanEval Pass@1 已达到 99.4%，MBPP 94.2%。在解决基准饱和问题的各种尝试中，软件工程方向脱颖而出，但现存的软件工程基准的饱和度也在快速上升。为此，本文提出了一种新的基准 Web-Bench，包含 50 个项目，每个项目包含 20 个有时序依赖关系的任务，他们依次实现了项目的各个特性，逼真模拟了人类开发项目的过程。Web-Bench 在设计时考虑了如何覆盖 Web 应用开发所依赖的基础：Web Standards 和 Web Frameworks。由于它们的庞大规模和复杂度，以及设计项目的工程师具备 5-10 年开发经验，最终设计出来的项目对于人类资深工程师而言都具有一定的复杂度（单项目平均 4-8 小时完成）。在我们给定的基准 Agent（Web-Agent）上，SOTA（Claude 3.7 Sonnet）Pass@1 仅有 24.1%，显著优于 SWE-Bench 的值 65.4% (Verified) 和 33.8% (Full) 。最后讨论了在任何开发领域中，Standards 和 Frameworks 分别代表着基础知识和效率工具，LLM 需要面向 Standards 和 Frameworks 做训练数据的优化。
 
-## 数据集结构
+## 基准结构
 
-目标：Dataset = 50 Projects * 20 Tasks/Project，Projects 覆盖核心前端标准、主流前端框架
+目标：Dataset = 50 Projects * 20 Tasks/Project，Projects 覆盖核心前端标准、主流前端框架。
 
-1. Dataset（数据集）：Projects 合集，提供 Full Dataset，未来有需要可提供 Lite Dataset
-2. Project（项目）：Dataset 中的一项，是一个 Monorepo Package
-3. Task（任务）：含需求描述、E2E 测试用例；20 个有时序递进关系的 Task 组成一个 Project
+1. Dataset（数据集）：Projects 合集，提供 Full Dataset，未来有需要可提供 Lite Dataset。
+2. Project（项目）：Dataset 中的一项。
+3. Task（任务）：含需求描述、E2E 测试用例；20 个有时序递进关系的 Task 组成一个 Project。平均每个任务有 3.6 个测试用例，平均每个项目有 72.4 个测试用例。
 
-## 项目结构
 <img width="500" src="https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e" alt="benchmark-construction" />
 
 ## 校准项目

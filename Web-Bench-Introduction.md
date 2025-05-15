@@ -1,39 +1,44 @@
 
-# Web-Bench 概要
-新基准 Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关成果已发表在 [arXiv](https://arxiv.org/abs/2505.07473)、[GitHub](https://github.com/bytedance/web-bench) 和 [HuggingFace](https://huggingface.co/datasets/bytedance-research/Web-Bench)。也发布了公开的 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)。
-- 结构：50 个独立开发的真实 Web 项目 🌐；这些项目覆盖较常见的业务场景（购物/博客/表格/画板/小游戏/..），包括核心的 Web Standards（DOM/BOM/CSS/SVG/Canvas/EcmaScript/Typescript/..） 和常用的 Frameworks（React/Vue/Redux/Tailwind/Nextjs/Prisma/..）。
-- 评估实验：让各种 LLM 在我们开发的基准 Agent 上跑，并用 Playwright E2E cases 验证结果的正确性。LLM 一次通过率（Pass@1）最高也仅有 25.1%（claude-3-7-sonnet），即 LLM 平均能完成项目的前 5 步（总 20）；Pass@2（带着 error context 再运行一次） 最高仅 35.3%。 
-- 复杂度：以前端工程视角看，这些项目属于中低复杂度。显然 LLM Coding 在真实项目中还有很大的提升空间 💪🏻，做这件事的初衷也是希望结合前端的工程经验探索一套基准，为 LLM 编程这个细分领域添砖加瓦。
+# Web-Bench Overview
+The new benchmark Web-Bench is designed to evaluate the coding capabilities of LLMs on real-world web projects 🌐. The related work has been released on [arXiv](https://arxiv.org/abs/2505.07473), [GitHub](https://github.com/bytedance/web-bench) and [HuggingFace](https://huggingface.co/datasets/bytedance-research/Web-Bench), along with a public [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard).
 
-## 背景
-2024 下半年在广泛阅读 LLM 编码基准论文后，发现一些共性问题和机会：
+* Structure: Web-Bench consists of 50 independently developed real-world web projects 🌐, covering common business scenarios such as e-commerce, blogs, spreadsheets, drawing boards, and mini-games. These projects include core Web Standards (DOM, BOM, CSS, SVG, Canvas, ECMAScript, TypeScript, etc.) and popular Frameworks (React, Vue, Redux, Tailwind, Next.js, Prisma, etc.).
+* Evaluation: Various LLMs are tested using our custom benchmark agent, and results are verified using Playwright E2E test cases. The highest Pass@1 (one-shot success rate) is only 25.1% (achieved by Claude-3-7-Sonnet), meaning the LLM can complete about the first 5 out of 20 tasks on average. The best Pass@2 (re-run with error context) reaches only 35.3%.
+* Complexity: From a frontend engineering perspective, these projects are of low to medium complexity. Clearly, there is still significant room for improvement 💪🏻 in LLM coding for real-world projects. The original motivation for this work was to combine frontend engineering experience to build a practical and meaningful benchmark for this subfield of LLM programming.
 
-| 基准要素 | 现有问题 | Web-Bench |
+## Background
+In the second half of 2024, after extensively reviewing papers on LLM code benchmarks, we identified several common issues and opportunities:
+
+| Benchmark | Problem | Web-Bench |
 |---|---|---|
-| 人员结构 | Top 基准中，大部分研究者是职业研究者或在校硕博，大部分没有深度参与到行业内的项目开发。也可能是这个原因，几乎所有基准都是直接用竞赛题或现成的开源项目（另一个原因：数据是现成的）。 | 我们是一群前端，有工程经验上的相对优势，能够构造项目级 Bench，尤其熟悉经典的 Browser-Server Web Projects。 |
-| 基准结构 | SWE-Bench 和我们目标较接近，数据来源于 Github 开源项目 PR，数据集是一系列离散的任务集合。 | 通过人工构造的项目可以让我们更加关注在产品所需要的能力方面。评测的过程中难度逐渐提高，类似游戏的闯关模式；同时尽量覆盖 Web 开发中所用到的协议和框架，能较全面验证 LLM Web Coding 能力。 |
-| 基准饱和 | 早期（2022 年前）的代码基准逐渐饱和，对大模型的评价和引导作用在减弱，如 HumanEval Pass@1 已达到 99.4%，MBPP 94.2%。 | 在我们给定的基准 Agent 上，SOTA（Claude 3.7 Sonnet）Pass@1 仅有 25.1%，显著优于 SWE-Bench 的值 65.4% (Verified) 和 33.8% (Full) ，给未来留出足够的空间；通过有一定复杂度的软件工程任务能较准确区分出模型间的差异。 |
+| Team | In most leading benchmarks, the majority of researchers are professional academics or graduate students, with limited hands-on experience in real-world industry projects. This may explain why nearly all benchmarks are built from competition problems or existing open-source projects — partly due to the availability of ready-made data. | In contrast, we are a team of frontend developers with practical engineering experience, giving us a relative advantage in constructing project-level benchmarks, particularly for classic browser–server web projects. |
+| Benchmark Structure | Among existing benchmarks, SWE-Bench is closest to our goal. It sources data from GitHub pull requests, and the dataset consists of a collection of discrete tasks. | By manually constructing projects, we can focus more explicitly on capabilities required in real-world products. The evaluation is designed with progressive difficulty, similar to a level-based game experience. At the same time, we aim to cover the standards and frameworks commonly used in web development, enabling a more comprehensive assessment of LLM web coding capabilities. |
+| Benchmark Saturation | Earlier benchmarks (before 2022) are gradually becoming saturated, which weakens their ability to evaluate and guide LLM development. For example, HumanEval has reached a Pass@1 of 99.4%, and MBPP is at 94.2%. | On our benchmark agent, the current SOTA (Claude 3.7 Sonnet) achieves only 25.1% Pass@1, which is significantly lower than SWE-Bench’s 65.4% (Verified) and 33.8% (Full), leaving ample headroom for future progress. Benchmarks built around software engineering tasks with moderate complexity can better distinguish between models’ capabilities. |
 
-# Web-Bench 论文简介
+# Web-Bench Paper Introduction
 
-## 中文摘要
-> 大语言模型在编程领域的应用在快速迭代：从代码助手、发展到自主编程代理 、再到通过自然语言生成完整项目。早期的大模型代码基准主要关注代码生成的准确性，但这些基准逐渐饱和，对大模型的评价和引导作用在减弱，如 HumanEval Pass@1 已达到 99.4%，MBPP 94.2%。在解决基准饱和问题的各种尝试中，软件工程方向脱颖而出，但现存的软件工程基准的饱和度也在快速上升。为此，本文提出了一种新的基准 Web-Bench，包含 50 个项目，每个项目包含 20 个有时序依赖关系的任务，他们依次实现了项目的各个特性，逼真模拟了人类开发项目的过程。Web-Bench 在设计时考虑了如何覆盖 Web 应用开发所依赖的基础：Web Standards 和 Web Frameworks。由于它们的庞大规模和复杂度，以及设计项目的工程师具备 5-10 年开发经验，最终设计出来的项目对于人类资深工程师而言都具有一定的复杂度（单项目平均 4-8 小时完成）。在我们给定的基准 Agent（Web-Agent）上，SOTA（Claude 3.7 Sonnet）Pass@1 仅有 24.1%，显著优于 SWE-Bench 的值 65.4% (Verified) 和 33.8% (Full) 。最后讨论了在任何开发领域中，Standards 和 Frameworks 分别代表着基础知识和效率工具，LLM 需要面向 Standards 和 Frameworks 做训练数据的优化。
+## Abstract
+> The application of large language models (LLMs) in the field of coding is evolving rapidly: from code assistants, to autonomous coding agents, and then to generating complete projects through natural language. Early LLM code benchmarks primarily focused on code generation accuracy, but these benchmarks have gradually become saturated. Benchmark saturation weakens their guiding role for LLMs. For example, HumanEval Pass@1 has reached 99.4% and MBPP 94.2%. Among various attempts to address benchmark saturation, approaches based on software engineering have stood out, but the saturation of existing software engineering benchmarks is rapidly increasing. To address this, we propose a new benchmark, Web-Bench, which contains 50 projects, each consisting of 20 tasks with sequential dependencies. The tasks implement project features in sequence, simulating real-world human development workflows. When designing Web-Bench, we aim to cover the foundational elements of Web development: Web Standards and Web Frameworks. Given the scale and complexity of these projects, which were designed by engineers with 5 to 10 years of experience, each presents a significant challenge. On average, a single project takes 4 to 8 hours for a senior engineer to complete. On our given benchmark agent (Web-Agent), SOTA (Claude 3.7 Sonnet) achieves only 25.1% Pass@1, significantly lower (better) than SWE-Bench's Verified (65.4%) and Full (33.8%) scores. Finally, we discuss that in any development field, Standards and Frameworks represent foundational knowledge and efficiency tools, respectively, and LLMs require optimization tailored to them.
 
-## 数据集结构
+## Benchmark Construction
+The Web-Bench dataset contains 50 projects, each consisting of 20 tasks with sequential dependencies.
 
-目标：Dataset = 50 Projects * 20 Tasks/Project，Projects 覆盖核心前端标准、主流前端框架
+1. Dataset: a collection of projects. Due to the evaluation cost, we plan to provide a Lite version in the future.
+2. Project: a single item in the dataset.
+3. Task: including a description and several end-to-end (E2E) testcases. On average, there are 3.6 cases per task and 72.4 cases per project.
 
-1. Dataset（数据集）：Projects 合集，提供 Full Dataset，未来有需要可提供 Lite Dataset
-2. Project（项目）：Dataset 中的一项，是一个 Monorepo Package
-3. Task（任务）：含需求描述、E2E 测试用例；20 个有时序递进关系的 Task 组成一个 Project
-
-## 项目结构
 <img width="500" src="https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e" alt="benchmark-construction" />
 
-## 校准项目
-引入了人工校准过程排除 tests、tasks 中的 bug。经过校准的项目成为“稳定项目”，目前开源了 50 个稳定项目。
+## Calibrate Project
 
-以下是部分稳定项目的标准解（人类写的代码）。从这些视频也能看出，这些项目仍然属于人类开发的大型项目中的某个模块，但即使如此对现有 LLM 来说，也足够有挑战。未来随着 LLM 能力的提升，Web-Bench 也应该适时升级。
+Use Web-Bench evaluation tool to Calibrate a project. That is, check for design issues in the project:
+
+1. Task issues, such as ambiguous descriptions, vulnerabilities, or obvious conflicts with testcases.
+2. Testcase issues, such as not rigorous enough or too strict.
+
+Calibrated projects are "stable projects", and 50 such stable projects have been open-sourced to date.
+
+Below are canonical solutions (human-written code) for some of these stable projects. From the videos, it is also evident that these projects represent modules within larger human-developed systems. Nonetheless, even at this level, they remain highly challenging for current LLMs. As LLM capabilities continue to improve, Web-Bench should also evolve accordingly.
 
 <table>
 <tr>  
@@ -58,54 +63,56 @@
 </tr>
 <table>
 
-## 评估流程
+## Evaluation Workflow
 
-以计算器项目为例：
+Take the calculator project as an example:
 
-### 初始状态
+### Initial Task
 <img width="500" src="https://github.com/user-attachments/assets/643eb157-f510-4865-901b-0c6202447fe5" alt="calculator-init" /> 
 
-### 最终状态
-人类写的代码，完成 20 tasks 之后：
+### Final Task
+After completing all 20 tasks, the human-written code is as follows:
 
 https://github.com/user-attachments/assets/28accfd5-b20c-438a-9345-d1f5963621a7
 
 ### Tasks & Tests 
 <img width="500" src="https://github.com/user-attachments/assets/6c4dcd63-c386-42a6-b627-1cd2071e0306" alt="calculator-tasks-tests" />
 
-### 评估过程
+### Workflow
 https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 
-## 评估实验结果
-### 基准 SOTA 对比
-如下图，Web-Bench 在我们给定的 Web-Agent 上，Pass@1 SOTA（claude-3-7-sonnet-20250219-thinking）25.1%。 即使对比较新的基准也仍然具备明显的优势，如 SWE-bench Verified SOTA 65.4%，其增速很快一年前 (2024.4) 该值仅为 25.6%。HumanEval 和 MBPP 都进入饱和区。
+## Evaluation Results
+### Compare SOTAs
+As shown in the following figure, HumanEval and MBPP have approached saturation. APPS and EvalPlus are approaching saturation. The SOTA for Web-Bench is 25.1%, which is lower (better) than that of the SWE-bench Full and Verified sets.
 
 <img width="500" src="https://github.com/user-attachments/assets/6cd7254c-f0df-408a-94e9-3874d97d0184" alt="sotas" />
 
-### LLM 对比
-如下二图，“claude-3-7-sonnet-20250219-thinking” 在 Pass@1 和 Pass@2 上均取得了最高成绩（采用 Best-of-5 采样，全文一致）。
-- Pass@1 的分布：Claude 系列模型表现最佳，其次是 GPT、Doubao、DeepSeek、LLAMA、Gemini、Qwen 等。
-- Pass@2 的分布：Claude 系列模型同样表现最佳，其次是 Doubao、DeepSeek、GPT、Gemini、LLAMA、Mistral 等。
+### Compare LLMs
+'claude-3-7-sonnet-20250219-thinking' achieves the highest Pass@1 and Pass@2 (using Best-of-5 sampling, as used throughout). 
+
+* From the Pass@1 distribution, Claude-series models exhibit the highest performance, followed by GPT, Doubao, DeepSeek, LLAMA, Gemini, Qwen, and others. 
+* From the Pass@2 distribution, Claude-series models exhibit the highest performance, followed by Doubao, DeepSeek, GPT, Gemini, LLAMA, Mistral, and others.
 
 <img width="400" src="https://github.com/user-attachments/assets/845d2cc4-e2e3-452d-ac6f-180ddc9c112f" alt="pass-1" />
 <img width="400" src="https://github.com/user-attachments/assets/f460ebb6-6ee2-4a30-a99c-e1f301dedd11" alt="pass-2" />
   
-各类 LLM 系列的 Pass@2 分布表明，更新的模型或参数规模更大的模型在 Web-Bench 中通常表现更好，这与广泛观察到的 Scaling Law 一致。
+
+The Pass@2 distribution across LLM series indicates that newer or larger-parameter models generally perform better in Web-Bench, which aligns with the commonly observed scaling law.
 
 <img width="400" src="https://github.com/user-attachments/assets/955f2d8d-09a6-407d-91af-b1ab11256fe5" alt="pass-2-series" />
 <img width="400" src="https://github.com/user-attachments/assets/7e4b0c9b-425f-44a9-9074-a0ffb1cd5b6c" alt="pass-2-series-2" />
   
-无论是 Pass@1 还是 Pass@2，闭源模型（图中以红色标识）仍然具有一定优势。
+regardless of Pass@1 or Pass@2, closed-source models (shown in red) also appear to have an advantage. 
 
 <img width="500" src="https://github.com/user-attachments/assets/1452b056-d055-48b1-b0c6-8a6789e87a4e" alt="open-closed" />
 
-## 更多
-更进一步的分析，如评估器（Evaluator）和基准 Agent 的工作细节，编码基准的发展方向讨论等可移步 Paper https://arxiv.org/abs/2505.07473 。
+## More
+For a more in-depth analysis — such as the working details of the Evaluator and benchmark Agent, or discussions on the future directions of coding benchmarks — please refer to the full paper https://arxiv.org/abs/2505.07473 .
 
-# Web-Bench 使用
-- 评估 [LLM 或 Agent](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up)
-- 下载[数据集](https://huggingface.co/datasets/bytedance-research/Web-Bench)
-- 查看 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)
+# Web-Bench Usage
+- Evaluate [LLM or Agent](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up)
+- Download [Dataset](https://huggingface.co/datasets/bytedance-research/Web-Bench)
+- Browse [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)
 
-# Web-Bench 贡献
-- [项目贡献指南](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B)
+# Web-Bench Contribution
+- [Project Contribution Guide](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B)
