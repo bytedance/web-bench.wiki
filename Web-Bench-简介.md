@@ -71,13 +71,13 @@ https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 - Pass@1 的分布：Claude 系列模型表现最佳，其次是 GPT、Doubao、DeepSeek、LLAMA、Gemini、Qwen 等。
 - Pass@2 的分布：Claude 系列模型同样表现最佳，其次是 Doubao、DeepSeek、GPT、Gemini、LLAMA、Mistral 等。
 
-<img width="500" src="https://github.com/user-attachments/assets/845d2cc4-e2e3-452d-ac6f-180ddc9c112f" alt="pass-1" />
-<img width="500" src="https://github.com/user-attachments/assets/f460ebb6-6ee2-4a30-a99c-e1f301dedd11" alt="pass-2" />
+<img width="400" src="https://github.com/user-attachments/assets/845d2cc4-e2e3-452d-ac6f-180ddc9c112f" alt="pass-1" />
+<img width="400" src="https://github.com/user-attachments/assets/f460ebb6-6ee2-4a30-a99c-e1f301dedd11" alt="pass-2" />
 
 各类 LLM 系列的 Pass@2 分布表明，更新的模型或参数规模更大的模型在 Web-Bench 中通常表现更好，这与广泛观察到的 Scaling Law 一致。
 
-<img width="500" src="https://github.com/user-attachments/assets/955f2d8d-09a6-407d-91af-b1ab11256fe5" alt="pass-2-series" />
-<img width="500" src="https://github.com/user-attachments/assets/7e4b0c9b-425f-44a9-9074-a0ffb1cd5b6c" alt="pass-2-series-2" />
+<img width="400" src="https://github.com/user-attachments/assets/955f2d8d-09a6-407d-91af-b1ab11256fe5" alt="pass-2-series" />
+<img width="400" src="https://github.com/user-attachments/assets/7e4b0c9b-425f-44a9-9074-a0ffb1cd5b6c" alt="pass-2-series-2" />
 
 
 无论是 Pass@1 还是 Pass@2，闭源模型（图中以红色标识）仍然具有一定优势。
