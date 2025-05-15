@@ -35,17 +35,27 @@ Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关
 
 以下是部分稳定项目的标准解（人类写的代码）。从这些视频也能看出，这些项目仍然属于人类开发的大型项目中的某个模块，但即使如此对现有 LLM 来说，也足够有挑战。未来随着 LLM 能力的提升，Web-Bench 也应该适时升级。
 
+<table>
+<tr>  
+<td>
  <img width="300" src="https://github.com/user-attachments/assets/17b69b6e-2780-4c41-b75b-f7b00b1c71ab" alt="canvas-3x" /> 
- <img width="300" src="https://github.com/user-attachments/assets/e025c84e-a2c1-40f0-96d0-7806df321370" alt="svg-solar-3x" /> 
- <img width="300" src="https://github.com/user-attachments/assets/4645efaf-6c62-4c4d-85d0-2752487b3f89" alt="chart-builder-3x" /> 
- <img width="300" src="https://github.com/user-attachments/assets/e5f5501e-0965-4455-957a-e15bda8eaa07" alt="react-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/40cb609c-b9ab-49c8-92c9-f68b62f0bbc1" alt="threejs-3x" /> 
+ <img width="300" src="https://github.com/user-attachments/assets/d5a69cae-aa86-4a6e-b5e6-b51ab4a5a1c0" alt="calculator-3x" /> 
+</td>  
+<td>
+ <img width="300" src="https://github.com/user-attachments/assets/e025c84e-a2c1-40f0-96d0-7806df321370" alt="svg-solar-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/e66cc1bb-bcde-4cba-916b-1f81f47e2638" alt="svg-3x" /> 
+ <img width="300" src="https://github.com/user-attachments/assets/e5f5501e-0965-4455-957a-e15bda8eaa07" alt="react-3x" /> 
+</td>  
+<td>
+ <img width="300" src="https://github.com/user-attachments/assets/4645efaf-6c62-4c4d-85d0-2752487b3f89" alt="chart-builder-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/8726b2c1-26ec-4658-a964-90b6393b9674" alt="grid-tailwind-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/20387863-69ef-4d8d-8a3e-e5f23fcbc399" alt="table-3x" /> 
- <img width="300" src="https://github.com/user-attachments/assets/d5a69cae-aa86-4a6e-b5e6-b51ab4a5a1c0" alt="calculator-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/408127a2-ecf1-4b5a-b353-d0a5b37dd912" alt="expression-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/361b151a-54da-4bb4-8e3e-d7b455fc340d" alt="bom-3x" /> 
+</td>  
+</tr>
+<table>
 
 ## 评估流程
 
