@@ -62,7 +62,7 @@
 以计算器项目为例：
 
 ### 初始状态
-<img width="500" src="https://github.com/user-attachments/assets/643eb157-f510-4865-901b-0c6202447fe5" alt="calculator-init" /> 
+<img width="700" src="https://github.com/user-attachments/assets/643eb157-f510-4865-901b-0c6202447fe5" alt="calculator-init" /> 
 
 ### 最终状态
 人类写的代码，完成 20 tasks 之后：
@@ -70,7 +70,7 @@
 https://github.com/user-attachments/assets/28accfd5-b20c-438a-9345-d1f5963621a7
 
 ### Tasks & Tests 
-<img width="500" src="https://github.com/user-attachments/assets/6c4dcd63-c386-42a6-b627-1cd2071e0306" alt="calculator-tasks-tests" />
+<img width="700" src="https://github.com/user-attachments/assets/6c4dcd63-c386-42a6-b627-1cd2071e0306" alt="calculator-tasks-tests" />
 
 ### 评估过程
 https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
