@@ -37,18 +37,18 @@ Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关
 
 <table>
 <tr>  
-<td>
+<td width="300">
  <img width="300" src="https://github.com/user-attachments/assets/17b69b6e-2780-4c41-b75b-f7b00b1c71ab" alt="canvas-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/40cb609c-b9ab-49c8-92c9-f68b62f0bbc1" alt="threejs-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/d5a69cae-aa86-4a6e-b5e6-b51ab4a5a1c0" alt="calculator-3x" /> 
 </td>  
-<td>
+<td width="300">
  <img width="300" src="https://github.com/user-attachments/assets/e025c84e-a2c1-40f0-96d0-7806df321370" alt="svg-solar-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/e66cc1bb-bcde-4cba-916b-1f81f47e2638" alt="svg-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/e5f5501e-0965-4455-957a-e15bda8eaa07" alt="react-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/ca8f467f-58dd-4f19-9434-0307662d0735" alt="survey-3x" />
 </td>  
-<td>
+<td width="300">
  <img width="300" src="https://github.com/user-attachments/assets/4645efaf-6c62-4c4d-85d0-2752487b3f89" alt="chart-builder-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/8726b2c1-26ec-4658-a964-90b6393b9674" alt="grid-tailwind-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/20387863-69ef-4d8d-8a3e-e5f23fcbc399" alt="table-3x" /> 
