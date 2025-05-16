@@ -27,6 +27,8 @@ The Web-Bench dataset contains 50 projects, each consisting of 20 tasks with seq
 2. Project: a single item in the dataset.
 3. Task: including a description and several end-to-end (E2E) testcases. On average, there are 3.6 cases per task and 72.4 cases per project.
 
+Task-2 depends on the execution result (’main’ element) of Task-1:
+
 <img width="500" src="https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e" alt="benchmark-construction" />
 
 ## Calibrate Project

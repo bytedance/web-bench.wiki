@@ -27,6 +27,8 @@
 2. Project（项目）：Dataset 中的一项。
 3. Task（任务）：含需求描述、E2E 测试用例；20 个有时序递进关系的 Task 组成一个 Project。平均每个任务有 3.6 个测试用例，平均每个项目有 72.4 个测试用例。
 
+20 个有时序递进关系的 Task 组成一个 Project。如下图，Task-2 依赖 Task-1 的执行结果（'main' 元素）：
+
 <img width="500" src="https://github.com/user-attachments/assets/0fe13b4e-2567-4639-a8fd-0946990d027e" alt="benchmark-construction" />
 
 ## 校准项目
