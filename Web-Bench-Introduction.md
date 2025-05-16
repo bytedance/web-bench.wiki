@@ -52,7 +52,7 @@ Below are canonical solutions (human-written code) for some of these stable proj
 <td width="300">
  <img width="300" src="https://github.com/user-attachments/assets/e025c84e-a2c1-40f0-96d0-7806df321370" alt="svg-solar-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/e66cc1bb-bcde-4cba-916b-1f81f47e2638" alt="svg-3x" /> 
- <img width="300" src="https://github.com/user-attachments/assets/e5f5501e-0965-4455-957a-e15bda8eaa07" alt="react-3x" /> 
+ <img width="300" src="https://github.com/user-attachments/assets/97c8205d-dfc4-47de-ab3f-85635f677597" alt="react-new-3x" /> 
  <img width="300" src="https://github.com/user-attachments/assets/ca8f467f-58dd-4f19-9434-0307662d0735" alt="survey-3x" />
 </td>  
 <td width="300">
