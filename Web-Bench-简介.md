@@ -68,7 +68,7 @@
 ### Web-Agent
 Web-Agent 是 “Evaluator” 中步骤 3 所描述的 agent 的一个实例。Web-Agent 是 Web-Bench 与 LLM 之间的交互模块，主要职责包括构建提示（prompt）、请求 LLM 接口，以及从 LLM 响应中提取生成的文件。
 
-<img width="700" src="https://github.com/user-attachments/assets/09a6e6d3-8d4e-47e2-83dc-efb62cc41901" alt="web-agent-workflow" /> 
+<img width="500" src="https://github.com/user-attachments/assets/09a6e6d3-8d4e-47e2-83dc-efb62cc41901" alt="web-agent-workflow" /> 
 
 
 ### 评估流程示例
