@@ -91,7 +91,7 @@ https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 
 ## 评估实验结果
 ### 基准 SOTA 对比
-如下图，Web-Bench 在我们给定的 Web-Agent 上，Pass@1 SOTA（claude-3-7-sonnet-20250219-thinking）25.1%。 即使对比较新的基准也仍然具备明显的优势，如 SWE-bench Verified SOTA 65.4%，其增速很快一年前 (2024.4) 该值仅为 25.6%。HumanEval 和 MBPP 都进入饱和区。
+如下图，Web-Bench 在我们给定的 Web-Agent 上，Pass@1 SOTA（claude-3-7-sonnet-20250219-thinking）25.1%。显著低于（优于）SWE-bench Full 和 Verified 子集。HumanEval 和 MBPP 都进入饱和区。
 
 <img width="500" src="https://github.com/user-attachments/assets/6cd7254c-f0df-408a-94e9-3874d97d0184" alt="sotas" />
 
