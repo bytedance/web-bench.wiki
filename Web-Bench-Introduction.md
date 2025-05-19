@@ -73,7 +73,7 @@ Below are canonical solutions (human-written code) for some of these stable proj
 ### Web-Agent
 Web-Agent is an instance of the agent described in "Evaluator" Step 3. Web-Agent is the interaction module between Web-Bench and LLM. Its main responsibilities are to build prompts, request LLM API, and extract files from LLM response.
 
-<img width="700" src="https://github.com/user-attachments/assets/09a6e6d3-8d4e-47e2-83dc-efb62cc41901" alt="web-agent-workflow" /> 
+<img width="500" src="https://github.com/user-attachments/assets/09a6e6d3-8d4e-47e2-83dc-efb62cc41901" alt="web-agent-workflow" /> 
 
 
 ### Evaluation Workflow Example
