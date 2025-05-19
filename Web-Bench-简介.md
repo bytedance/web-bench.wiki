@@ -118,7 +118,7 @@ https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 # Web-Bench 使用
 - 评估 [LLM 或 Agent](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up)
 - 下载[数据集](https://huggingface.co/datasets/bytedance-research/Web-Bench)
-- 查看 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)
+- 查看 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)，提交评估结果
 
 # Web-Bench 贡献
 - [项目贡献指南](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B)

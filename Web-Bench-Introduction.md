@@ -125,7 +125,7 @@ For a more in-depth analysis — such as the working details of the Evaluator an
 # Web-Bench Usage
 - Evaluate [LLM or Agent](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up)
 - Download [Dataset](https://huggingface.co/datasets/bytedance-research/Web-Bench)
-- Browse [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)
+- Browse [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard), and submit evaluation result
 
 # Web-Bench Contribution
 - [Project Contribution Guide](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B)
