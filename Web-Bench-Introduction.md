@@ -67,20 +67,31 @@ Below are canonical solutions (human-written code) for some of these stable proj
 
 ## Evaluation Workflow
 
+### Evaluator
+<img width="700" src="https://github.com/user-attachments/assets/e1f69d2e-f738-419c-8704-c058d892ea07" alt="evaluator-workflow" /> 
+
+### Web-Agent
+Web-Agent is an instance of the agent described in "Evaluator" Step 3. Web-Agent is the interaction module between Web-Bench and LLM. Its main responsibilities are to build prompts, request LLM API, and extract files from LLM response.
+
+<img width="700" src="https://github.com/user-attachments/assets/09a6e6d3-8d4e-47e2-83dc-efb62cc41901" alt="web-agent-workflow" /> 
+
+
+### Evaluation Workflow Example
+
 Take the calculator project as an example:
 
-### Initial Task
+#### Initial Task
 <img width="700" src="https://github.com/user-attachments/assets/643eb157-f510-4865-901b-0c6202447fe5" alt="calculator-init" /> 
 
-### Final Task
+#### Final Task
 After completing all 20 tasks, the human-written code is as follows:
 
 https://github.com/user-attachments/assets/28accfd5-b20c-438a-9345-d1f5963621a7
 
-### Tasks & Tests 
+#### Tasks & Tests 
 <img width="700" src="https://github.com/user-attachments/assets/6c4dcd63-c386-42a6-b627-1cd2071e0306" alt="calculator-tasks-tests" />
 
-### Workflow
+#### Workflow
 https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 
 ## Evaluation Results

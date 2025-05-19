@@ -59,22 +59,34 @@
 </tr>
 <table>
 
+
 ## 评估流程
+
+### 评估器
+<img width="700" src="https://github.com/user-attachments/assets/e1f69d2e-f738-419c-8704-c058d892ea07" alt="evaluator-workflow" /> 
+
+### Web-Agent
+Web-Agent 是 “Evaluator” 中步骤 3 所描述的 agent 的一个实例。Web-Agent 是 Web-Bench 与 LLM 之间的交互模块，主要职责包括构建提示（prompt）、请求 LLM 接口，以及从 LLM 响应中提取生成的文件。
+
+<img width="700" src="https://github.com/user-attachments/assets/09a6e6d3-8d4e-47e2-83dc-efb62cc41901" alt="web-agent-workflow" /> 
+
+
+### 评估流程示例
 
 以计算器项目为例：
 
-### 初始状态
+#### 初始状态
 <img width="700" src="https://github.com/user-attachments/assets/643eb157-f510-4865-901b-0c6202447fe5" alt="calculator-init" /> 
 
-### 最终状态
+#### 最终状态
 人类写的代码，完成 20 tasks 之后：
 
 https://github.com/user-attachments/assets/28accfd5-b20c-438a-9345-d1f5963621a7
 
-### Tasks & Tests 
+#### Tasks & Tests 
 <img width="700" src="https://github.com/user-attachments/assets/6c4dcd63-c386-42a6-b627-1cd2071e0306" alt="calculator-tasks-tests" />
 
-### 评估过程
+#### 评估过程
 https://github.com/user-attachments/assets/21af440c-79fb-4ba9-8c60-8bd77a6d1989
 
 ## 评估实验结果
