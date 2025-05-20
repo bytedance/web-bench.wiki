@@ -1,0 +1,1 @@
+> [arXiv Paper](https://arxiv.org/abs/2505.07473) |  [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)  | [HuggingFace](https://huggingface.co/datasets/bytedance-research/Web-Bench)
