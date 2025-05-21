@@ -1,1 +1,0 @@
-  ![](./images/sotas.png)
