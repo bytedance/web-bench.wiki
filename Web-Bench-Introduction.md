@@ -119,13 +119,19 @@ regardless of Pass@1 or Pass@2, closed-source models (shown in red) also appear 
 
 <img width="500" src="https://github.com/user-attachments/assets/1452b056-d055-48b1-b0c6-8a6789e87a4e" alt="open-closed" />
 
-## More
+# More
 For a more in-depth analysis — such as the working details of the Evaluator and benchmark Agent, or discussions on the future directions of coding benchmarks — please refer to the full paper https://arxiv.org/abs/2505.07473 .
 
-# Web-Bench Usage
+## Usage
 - Evaluate [LLM or Agent](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up)
 - Download [Dataset](https://huggingface.co/datasets/bytedance-research/Web-Bench)
 - Browse [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard), and submit evaluation result
 
-# Web-Bench Contribution
+## Contribution
 - [Project Contribution Guide](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B)
+
+## Roadmap
+1. Explore more Web Standards and Frameworks
+2. Explore more business scenarios
+3. Explore more software engineer domains, e.g. backend, BI
+4. Improve Project Construction Efficiency
