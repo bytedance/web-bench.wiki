@@ -55,6 +55,6 @@
   ```
 
 
-### For Agent Develop
+### For Agent Developer
 
 If you want your own agent for evaluation, detail in [Custom Agent](https://github.com/bytedance/web-bench/wiki/Custom-Agent).
