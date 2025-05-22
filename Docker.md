@@ -1,5 +1,3 @@
-# Docker
-
 Refer to the [Docker setup guide](https://docs.docker.com/engine/install/) for instructions on installing Docker on your machine
 
 ## Build
