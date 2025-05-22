@@ -1,7 +1,11 @@
 
 ### Add custom agent for evaluation
 
-Web-Bench supports custom agent capabilities by invoking your custom agent API through the built-in 'http' agent mode. During the ["Call Agent"](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction#evaluator) step, the agent will:
+Web-Bench supports custom agent capabilities by invoking your custom agent API through the built-in 'http' agent mode. 
+
+Before that, you need to complete the [installation](https://github.com/bytedance/web-bench?tab=readme-ov-file#-installation).
+
+During the ["Call Agent"](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction#evaluator) step, the agent will:
 
 1. Pass the Evaluator's context to your agent.
 2. Return the your anget's response to the Evaluator without modifications.
