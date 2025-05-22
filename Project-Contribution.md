@@ -50,7 +50,7 @@ When submitting a Pull Request to `dev/vx.0.0` branch, you must include a calibr
 2. Sometimes it’s difficult to design everything in one step — you can first try 1 task, 3 tasks, or 5 tasks, and then go back to the previous step.
 3. Use `readme.md` as the Project Design Document. It is recommended to include: technical background, project background, [Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage) and [Reference](#reference-structure). Refer to the [DOM readme](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md) for an example.
 
-For projects focused on business, we recommend referencing: `projects/svg-chart`, `projects/chart` (which depends on `projects/svg-chart`), `projects/table`.
+For projects focused on business, we recommend referencing: [`calculator`](https://github.com/bytedance/web-bench/tree/main/projects/table), [`svg-chart`](https://github.com/bytedance/web-bench/tree/main/projects/svg-chart).
 
 Directions that may be more challenging for LLMs:
 1. Multi-file projects tend to be more challenging than single-file ones — we’ve seen this in multiple existing projects.
