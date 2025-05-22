@@ -64,35 +64,3 @@
    4. `info` – model metadata in `apps/eval/src/model.json`.
 
    5. `chat` – custom request method that returns the generated text from the LLM.
-
-### Add CustomAgent for evaluation
-
-Web-Bench supports custom Agent capabilities by invoking your custom Agent API through the built-in 'http' agent mode. During the "Call Agent" step, the HTTP-Agent will:
-
-1. Pass the Evaluator's context to your CustomAgent.
-2. Return the CustomAgent's response to the Evaluator without modifications.
-
-Therefore, the **request and response formats** of your CustomAgent must adhere to the following interfaces:
-
-```typescript
-export interface AgentRequest {
-  type: 'normal' | 'init'
-
-  task: string
-
-  // Code files, key is filePath, value is fileContent
-  files?: Record<string, string>
-
-  // Error context
-  error?: string
-}
-
-
-export interface AgentResponse {
-  // Code files, key is filePath, value is fileContent
-  files: Record<string, string>
-
-  // [filePath:string]: string  Poor Extension
-}
-```
-

@@ -11,3 +11,7 @@ docker build -f ./start.dockerfile -t web-bench .
 ```bash
 docker run -v $(pwd)/apps/eval/src/config.json5:/app/apps/eval/src/config.json5 -t web-bench
 ```
+
+## Note
+The current mode only supports evaluation, not development.
+
