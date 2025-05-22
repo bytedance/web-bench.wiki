@@ -68,13 +68,13 @@ Directions that may be more challenging for LLMs:
     1. Task 1-5, Easy. Use `rush eval` to validate with the following models. see [doc](https://github.com/bytedance/web-bench?tab=readme-ov-file#-set-up).
         ```json5
         "models": [
-          "claude-3-5-sonnet-20241022",
+          "claude-3-7-sonnet-latest",
           "openai/gpt-4o",
           "deepseek/deepseek-chat"
         ]
         ```
-    2. Tasks 6–10: Moderate. You can use the above models to verify feasibility; both success and failure are acceptable.
-    3. Tasks 11–20: Challenging. These should ideally be difficult even for the current top-performing LLMs (i.e., not guaranteed to succeed every time).
+    2. Tasks 6–10, Moderate. You can use the above models to verify feasibility; both success and failure are acceptable.
+    3. Tasks 11–20, Challenging. These should ideally be difficult even for the current top-performing LLMs (i.e., not guaranteed to succeed every time).
 3. After completing the tasks, use an LLM to validate:
     * English grammar
     * Sentence clarity and conciseness
