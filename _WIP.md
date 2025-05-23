@@ -1,6 +1,6 @@
 # [Demo](./从零设计一个项目.md)
 - [x] [Projects](Projects)
-  - TODO 技术方向给几个参考建议
+  - 技术方向给几个参考建议
 - [x] [Calibrate-Project](Calibrate-Project) and template https://arxiv.org/html/2505.07473v1#A4
 - [ ] 让官欣仪试用一遍
 - [ ] 确认是否可以让更多人用 Doubao，每日限额够多少人用
