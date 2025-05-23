@@ -1,10 +1,18 @@
 # Projects
 
 ## Overview
+
+During the design process of the project, different business scenarios were selected: Games, Utilities, Charts, Drawing Boards, Surveys, Data Tables, Blog Sites, Document Sites, etc., so that the final Benchmark is closer to real-world software engineering. 
+
  <img width="260" src="asset/project-scenarios.png" alt="Project Scenarios" /> 
+
+Web-Bench covers the core Web standards and mainstream development frameworks that Web application development relies on.
+
  <img width="480" src="asset/standards-frameworks.png" alt="Standards and Frameworks" /> 
 
 ## Standards 
+Web Standards are the basic knowledge of Web development, especially those that are frequently used, offer extensive functionality, and enable more complex features. We have selected the core standards that Web applications rely on, covering HTML, CSS and JavaScript.
+
 | Project | Domain | Description | Scenario |
 | --- | --- | --- | --- |
 | Flex | CSS | The layout of items in one dimension. The children of a flex container can be laid out in any direction, and can "flex" their sizes, either growing to fill unused space or shrinking to avoid overflowing the parent. It is widely used in almost all web applications. | Homepage |
@@ -28,6 +36,15 @@
 | Chart | Javascript | A Chart Builder based on SVG-Chart Project, to generate a chart with user's config. | Chart |
 
 ## Frameworks
+In the early stages of Web development, there were not many development frameworks, and various Web applications could be developed using native technologies. However, with the rise of Web 2.0, both the technical complexity and application scale of Web applications have increased dramatically, and the development efficiency based solely on native Web technology has been challenged. Development frameworks have brought greater abstraction capabilities, improved development efficiency, and enhanced collaboration to Web development, covering its main aspects:
+
+* UI Framework: Usually provides a component-based development model and supporting development tools to improve the efficiency of single-unit development and collaboration, such as React, Vue, Angular, Threejs, etc.
+* State Management: UI state management is one of the core tasks in Web application development. Excellent frameworks will simplify the state model and improve development and maintenance efficiency, such as Redux, Zustand, Jotai, Mobx, etc. 
+* CSS Framework: Improves CSS maintainability and development efficiency by enhancing basic capabilities such as variables, modules, functions, or providing CSS utilities. Examples include SASS, LESS, Stylus, Tailwind, etc.
+* Build: Web applications eventually run in browsers, and during the development phase, JS code and various resources (CSS, images, icons etc.) are usually split into many modules (or files), which require modular packaging using build tools, as well as optimization such as merging and compression. At the same time, build tools are also required to unify the development experience — handling JS syntax conversion, CSS preprocessing, and integration of various tools (including linting, formatting, testing frameworks, etc.) — such as Webpack, Vite, Parcel, etc.
+* Fullstack Framework: Fullstack usually refers to the ability of developers to handle both front-end (such as UI) and back-end (such as data and logic processing) development. In this context, it refers to frameworks that support both front-end and back-end development, such as Next.js, Nuxt, Express.js, etc.
+* Database Framework Data management is a relatively independent and core part of back-end logic. Data can be managed directly via SQL using tools like SQLite, or through object-relational mapping frameworks such as Prisma and Sequelize.
+
 | Project | Domain | Stars/K | Description | Scenario |
 | --- | --- | --- | --- | --- |
 | React | UI | 229 | Developers can build user interfaces with components. A component is a piece of the user interface that has its own logic and appearance. A component can be as small as a button, or as large as an entire page. Vue, Angular are the similar frameworks. React has also become one of the preferred UI frameworks in software engineering practice. | Blog |
