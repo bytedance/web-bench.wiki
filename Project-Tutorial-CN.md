@@ -296,4 +296,4 @@ https://github.com/user-attachments/assets/bda54f29-0f67-470f-93f5-052cc8bbcd4d
 2. 评估报告：以本文项目为例，报告位于 `projects/demo/eval/eval-yyyyMMdd-hhmmss/report`，请将该目录打包。
 
 # 更进一步
-查看更多[项目设计细节](Project-Contribution#design-project)。
+查看更多[项目设计细节](Project-Contribution#2-design-project)。
