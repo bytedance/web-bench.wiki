@@ -1,3 +1,8 @@
-- Introduction: [English](Web-Bench-Introduction) | [中文](Web-Bench-简介)
-- Project Contribution Guide: [English](Project-Contribution)
-- Project Tutorial: [English](Project-Tutorial) | [中文](Project-Tutorial-CN)
+- Introduction
+  - [English](Web-Bench-Introduction) 
+  - [中文](Web-Bench-简介)
+- Project Contribution Guide
+  - [English](Project-Contribution)
+- Project Tutorial
+  - [English](Project-Tutorial) 
+  - [中文](Project-Tutorial-CN)
