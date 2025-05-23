@@ -2,7 +2,7 @@
 
 Web-Bench 1.0 虽然发布了 50 项目，但远未覆盖完常见的业务场景、标准和框架。Web-Bench 开源的目标之一是借助社区力量补齐项目，预计在 Web-Bench 2.0 中将新增 50 项目，使项目总数达到 100（2000 任务）。在此邀请更多同学参与 Web-Bench 的开源建设。
 
-已覆盖的业务场景、标准和框架：
+已覆盖的业务场景、标准和框架，详细介绍见 [完整项目列表](Projects)：
 
  <img width="300" src="asset/project-scenarios.png" alt="Project Scenarios" /> 
  <img width="450" src="asset/standards-frameworks.png" alt="Standards and Frameworks" /> 
