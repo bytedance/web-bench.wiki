@@ -4,8 +4,8 @@ Web-Bench 1.0 虽然发布了 50 项目，但远未覆盖完常见的业务场�
 
 已覆盖的业务场景、标准和框架，详细介绍见 [完整项目列表](Projects)：
 
- <img width="300" src="asset/project-scenarios.png" alt="Project Scenarios" /> 
- <img width="450" src="asset/standards-frameworks.png" alt="Standards and Frameworks" /> 
+ <img width="260" src="asset/project-scenarios.png" alt="Project Scenarios" /> 
+ <img width="480" src="asset/standards-frameworks.png" alt="Standards and Frameworks" /> 
 
 本文将介绍如何从零开始设计、校准一个项目。
 
