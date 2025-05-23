@@ -279,10 +279,16 @@ https://github.com/user-attachments/assets/bda54f29-0f67-470f-93f5-052cc8bbcd4d
 
 ### 3.3. 校准文档
 
-将校准过程的记录下来，尤其是将测试未通过时的改动记录下来，就形成了校准文档。以“3.2. 模拟 Bug”为例，校准文档类似。
+将校准过程的记录下来，尤其是将测试未通过时的改动记录下来，就形成了校准文档。以“3.2. 模拟 Bug”为例，校准文档类似：
+
+|开始于| 失败于 | 评估结果| 失败的任务 | 改动 / LLM Codes | 改动 / `src/` or `test/` | 改动 / `tasks.jsonl` |
+|--|--|--|--|--|--|--|
+|1|2|测试通过|-|-|-|-|
+|3|3|测试失败 <img width="500" src="asset/demo-task-3-1st.png" alt="demo-task-3-1st" />  | （填写任务描述） | - | - | 推荐用 diff 视图：<img width="500" src="asset/demo-task-3-diff.png" alt="demo-task-3-diff" /> |
+|3|-|测试通过|-|-|-|-|
 
 ## 4. 提交 PR
 向 `dev/2.0.0` 分支发起 Pull Request，需要附带校准文档。 
 
 # 更进一步
-1. 查看更多[项目设计细节](Project-Contribution#project-design-guide)
+查看更多[项目设计细节](Project-Contribution#project-design-guide)。

@@ -1,4 +1,3 @@
-* [Project Contribution](https://github.com/bytedance/web-bench/wiki/Project-Contribution)
-* [Web-Bench Introduction](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction)
-* [Web-Bench-简介](https://github.com/bytedance/web-bench/wiki/Web-Bench-简介)
-
+- Introduction: [English](Web-Bench-Introduction), [中文](Web-Bench-简介)
+- Project Contribution Guide: [English](Project-Contribution)
+- Project Tutorial: [中文](Project-Tutorial-CN)
