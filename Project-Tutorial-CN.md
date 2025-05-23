@@ -288,7 +288,10 @@ https://github.com/user-attachments/assets/bda54f29-0f67-470f-93f5-052cc8bbcd4d
 |3|-|测试通过|-|-|-|-|
 
 ## 4. 提交 PR
-向 `dev/2.0.0` 分支发起 Pull Request，需要附带校准文档。 
+向 `dev/2.0.0` 分支发起 Pull Request，需要附带：
+
+1. 校准文档。
+2. 评估报告：以本文项目为例，报告位于 `projects/demo/eval/eval-yyyyMMdd-hhmmss/report`，请将该目录打包。
 
 # 更进一步
 查看更多[项目设计细节](Project-Contribution#project-design-guide)。
