@@ -2,7 +2,7 @@
 
 Web-Bench 1.0 虽然发布了 50 项目，但远未覆盖完常见的业务场景、标准和框架。Web-Bench 开源的目标之一是借助社区力量补齐项目，预计在 Web-Bench 2.0 中将新增 50 项目，使项目总数达到 100（2000 任务）。在此邀请更多同学参与 Web-Bench 的开源建设。
 
-已覆盖的业务场景、标准和框架，详细介绍见 [完整项目列表](Projects)：
+已覆盖的业务场景、标准和框架，详细介绍见 [完整项目列表](https://github.com/bytedance/web-bench/wiki/Projects)：
 
  <img width="260" src="asset/project-scenarios.png" alt="Project Scenarios" /> 
  <img width="480" src="asset/standards-frameworks.png" alt="Standards and Frameworks" /> 
@@ -10,7 +10,7 @@ Web-Bench 1.0 虽然发布了 50 项目，但远未覆盖完常见的业务场�
 本文将介绍如何从零开始设计、校准一个项目。
 
 # 前置准备
-1. [Web Bench 简介](Web-Bench-简介)
+1. [Web Bench 简介](https://github.com/bytedance/web-bench/wiki/Web-Bench-简介)
 2. [安装](https://github.com/bytedance/web-bench/blob/main/README.zh_CN.md#-%E5%AE%89%E8%A3%85)
 
 本教程所有代码在 [projects/demo](https://github.com/bytedance/web-bench/tree/main/projects/demo)。
@@ -19,7 +19,7 @@ Web-Bench 1.0 虽然发布了 50 项目，但远未覆盖完常见的业务场�
 出于简化的目的，本教程所设计的项目只包含 3 个任务。
 
 ## 1. 准备
-参考[文档](Project-Contribution#1-prepare)。下左图为初始文件结构，右图为最终的文件结构，右图多出了 3 个测试文件 `task-n.spec.js` 对应着 3 个任务：
+参考[文档](https://github.com/bytedance/web-bench/wiki/Project-Contribution#1-prepare)。下左图为初始文件结构，右图为最终的文件结构，右图多出了 3 个测试文件 `task-n.spec.js` 对应着 3 个任务：
 
 > <img width="240" src="./asset/demo-init-files.png" alt="demo-files" /> <img width="240" src="./asset/demo-files.png" alt="demo-init-files" />
 
@@ -253,7 +253,7 @@ test('click #login with empty password', async ({ page }) => {
 
 ## 3. 校准项目
 
-参考[配置](Config)，请更新 `apps/eval/src/config.json5`：
+参考[配置](https://github.com/bytedance/web-bench/wiki/Config)，请更新 `apps/eval/src/config.json5`：
 - models：推荐 claude-3-7-sonnet-latest，有条件可增加 gpt-4.1、deepseek/deepseek-r1、doubao-pro-1.5-32k-thinking 等；综合考虑 Pass@1、Pass@2，详见[参考数据](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B#llm-%E5%AF%B9%E6%AF%94)。
 ```js
 {
@@ -304,7 +304,7 @@ https://github.com/user-attachments/assets/bda54f29-0f67-470f-93f5-052cc8bbcd4d
 |3|3|测试失败 <img width="500" src="asset/demo-task-3-1st.png" alt="demo-task-3-1st" />  | （填写任务描述） | - | - | 推荐用 diff 视图：<img width="500" src="asset/demo-task-3-diff.png" alt="demo-task-3-diff" /> |
 |3|-|测试通过|-|-|-|-|
 
-查看更多[项目校准细节](Project-Contribution#3-calibrate-project)。
+查看更多[项目校准细节](https://github.com/bytedance/web-bench/wiki/Project-Contribution#3-calibrate-project)。
 
 ## 4. 提交 PR
 向 `dev/2.0.0` 分支发起 Pull Request，需要附带：
@@ -313,7 +313,7 @@ https://github.com/user-attachments/assets/bda54f29-0f67-470f-93f5-052cc8bbcd4d
 2. 评估报告：以本文项目为例，报告位于 `projects/demo/eval/eval-yyyyMMdd-hhmmss/report`，请将该目录打包。
 
 # 下一步
-查看更多[项目设计细节](Project-Contribution#2-design-project)。
+查看更多[项目设计细节](https://github.com/bytedance/web-bench/wiki/Project-Contribution#2-design-project)。
 
 设计一个真实项目，可从以下方向着手：
 1. 找到你感兴趣且熟悉的业务场景和框架（且不在[项目列表](https://github.com/bytedance/web-bench/wiki/Projects)中），这会降低学习成本且产出的项目质量更高
