@@ -12,9 +12,8 @@ Web-Bench 1.0 虽然发布了 50 项目，但远未覆盖完常见的业务场�
 # 前置准备
 1. [Web Bench 简介](Web-Bench-简介)
 2. [安装](https://github.com/bytedance/web-bench/blob/main/README.zh_CN.md#-%E5%AE%89%E8%A3%85)
-3. [配置](Config)
 
-以上完成后，可运行 `rush eval`（下文会用到）。本教程所有代码在 [projects/demo](https://github.com/bytedance/web-bench/tree/main/projects/demo)。
+本教程所有代码在 [projects/demo](https://github.com/bytedance/web-bench/tree/main/projects/demo)。
 
 # 项目设计
 出于简化的目的，本教程所设计的项目只包含 3 个任务。
@@ -245,13 +244,28 @@ test('click #login with empty password', async ({ page }) => {
 
 #### 2.3.4. 测试
 
- 1. `npm t -- -a`，运行 `test/*` 所有用例
-    * `npm t -- 2`，运行从 init 到 task-2 的所有用例，即 `test/init.spec test/task-1.spec test/task-2.spec`
- 2. `--reporter=list`，可选，每个用例展示一行结果
+1. `cd projects/demo`
+2. `npm t -- -a`，运行 `test/*` 所有用例
+    - `npm t -- 2`，运行从 init 到 task-2 的所有用例，即 `test/init.spec test/task-1.spec test/task-2.spec`
+3. `--reporter=list`，可选，每个用例展示一行结果
 
 <img width="500" src="asset/demo-tests.png" alt="Demo Tests" /> 
 
 ## 3. 校准项目
+
+参考[配置](Config)，请更新 `apps/eval/src/config.json5`：
+- models：推荐 claude-3-7-sonnet-latest，有条件可增加 gpt-4.1、deepseek/deepseek-r1、doubao-pro-1.5-32k-thinking 等；综合考虑 Pass@1、Pass@2，详见[参考数据](https://github.com/bytedance/web-bench/wiki/Web-Bench-%E7%AE%80%E4%BB%8B#llm-%E5%AF%B9%E6%AF%94)。
+```js
+{
+  "projects": ["@web-bench/demo"],
+  "models": ["xxx", "yyy"]
+}
+```
+
+请更新 `apps/eval/.env`：
+```bash
+XXXX_API_KEY=xxx
+```
 
 ### 3.1. 校准过程
 
@@ -295,7 +309,7 @@ https://github.com/user-attachments/assets/bda54f29-0f67-470f-93f5-052cc8bbcd4d
 ## 4. 提交 PR
 向 `dev/2.0.0` 分支发起 Pull Request，需要附带：
 
-1. 校准文档。
+1. 校准文档：在线文档、离线的 Markdown 或 PDF 均可。
 2. 评估报告：以本文项目为例，报告位于 `projects/demo/eval/eval-yyyyMMdd-hhmmss/report`，请将该目录打包。
 
 # 下一步
