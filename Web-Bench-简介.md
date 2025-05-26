@@ -1,4 +1,6 @@
 
+⭐️ [Web-Bench 教程：从零设计一个项目](Project-Tutorial-CN)：Web-Bench 开源的目标之一是借助社区力量补齐项目，预计在 Web-Bench 2.0 中将新增 50 项目，使项目总数达到 100（2000 任务）。在此邀请更多同学参与 Web-Bench 的开源建设！
+
 # Web-Bench 概要
 新基准 Web-Bench 用于评估 LLM 在真实 Web 项目 🌐 上的编程表现，相关成果已发表在 [arXiv](https://arxiv.org/abs/2505.07473)、[GitHub](https://github.com/bytedance/web-bench) 和 [HuggingFace](https://huggingface.co/datasets/bytedance-research/Web-Bench)。也发布了公开的 [Leaderboard](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard)。
 - 结构：50 个独立开发的真实 Web 项目 🌐；这些项目覆盖较常见的业务场景（购物/博客/表格/画板/小游戏/..），包括核心的 Web Standards（DOM/BOM/CSS/SVG/Canvas/EcmaScript/Typescript/..） 和常用的 Frameworks（React/Vue/Redux/Tailwind/Nextjs/Prisma/..）。

@@ -295,5 +295,12 @@ https://github.com/user-attachments/assets/bda54f29-0f67-470f-93f5-052cc8bbcd4d
 1. 校准文档。
 2. 评估报告：以本文项目为例，报告位于 `projects/demo/eval/eval-yyyyMMdd-hhmmss/report`，请将该目录打包。
 
-# 更进一步
+# 下一步
 查看更多[项目设计细节](Project-Contribution#2-design-project)。
+
+设计一个真实项目，可从以下方向着手：
+1. 找到你感兴趣且熟悉的业务场景和框架（且不在[项目列表](https://github.com/bytedance/web-bench/wiki/Projects)中），这会降低学习成本且产出的项目质量更高
+2. 项目需要一定的复杂度，因为 Web-Bench 背后其实是用真实项目的复杂度来衡量 LLM 的综合编码能力。大致是：
+    1. 代码量 1000-3000 行
+    2. 有组件（或类、文件）的依赖关系
+    3. （如有）数据表若干个，且有引用关系 等
