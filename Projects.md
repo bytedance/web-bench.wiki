@@ -1,6 +1,4 @@
-# Projects
-
-## Overview
+# Overview
 
 During the design process of the project, different business scenarios were selected: Games, Utilities, Charts, Drawing Boards, Surveys, Data Tables, Blog Sites, Document Sites, etc., so that the final Benchmark is closer to real-world software engineering. 
 
@@ -10,7 +8,7 @@ Web-Bench covers the core Web standards and mainstream development frameworks th
 
  <img width="480" src="asset/standards-frameworks.png" alt="Standards and Frameworks" /> 
 
-## Standards 
+# Standards 
 Web Standards are the basic knowledge of Web development, especially those that are frequently used, offer extensive functionality, and enable more complex features. We have selected the core standards that Web applications rely on, covering HTML, CSS and JavaScript.
 
 | Project | Domain | Description | Scenario |
@@ -35,7 +33,7 @@ Web Standards are the basic knowledge of Web development, especially those that 
 | SVG-Chart | Javascript | A chart library based on SVG technology, including common charts: LineChart, ScatterChart, StepChart, AreaChart, BarChart, PieChart. | Chart |
 | Chart | Javascript | A Chart Builder based on SVG-Chart Project, to generate a chart with user's config. | Chart |
 
-## Frameworks
+# Frameworks
 In the early stages of Web development, there were not many development frameworks, and various Web applications could be developed using native technologies. However, with the rise of Web 2.0, both the technical complexity and application scale of Web applications have increased dramatically, and the development efficiency based solely on native Web technology has been challenged. Development frameworks have brought greater abstraction capabilities, improved development efficiency, and enhanced collaboration to Web development, covering its main aspects:
 
 * UI Framework: Usually provides a component-based development model and supporting development tools to improve the efficiency of single-unit development and collaboration, such as React, Vue, Angular, Threejs, etc.

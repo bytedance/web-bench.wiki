@@ -1,5 +1,3 @@
-# Project Contribution Guide
-
 # 1. Prepare
 1. Create a new project named `new-project`
 ```bash
