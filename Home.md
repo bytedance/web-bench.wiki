@@ -1,8 +1,11 @@
-- Introduction
-  - [English](Web-Bench-Introduction)
+- [Installation](https://github.com/bytedance/web-bench?tab=readme-ov-file#-installation)
+  - [Config](Config)
+  - [Config-Parameters](Config-Parameters)
+  - [Custom-Agent](Custom-Agent)
+  - [Docker](Docker)
+- [Introduction](Web-Bench-Introduction)
   - [中文](Web-Bench-简介)
 - [Project Contribution Guide](Project-Contribution)
-- Project Tutorial
-  - [English](Project-Tutorial)
+- [Project Tutorial](Project-Tutorial)
   - [中文](Project-Tutorial-CN)
 - [Projects](Projects)
