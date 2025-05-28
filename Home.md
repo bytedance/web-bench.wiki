@@ -8,6 +8,7 @@
 - Contribution Guide
   - [Project Contribution](https://github.com/bytedance/web-bench/wiki/Project-Contribution)
   - [Evaluator Contribution](https://github.com/bytedance/web-bench/wiki/Evaluator-Contribution)
+  - [Web-Agent Contribution](https://github.com/bytedance/web-bench/wiki/Web-Agent-Contribution)
 - [Project Tutorial](https://github.com/bytedance/web-bench/wiki/Project-Tutorial)
   - [中文](https://github.com/bytedance/web-bench/wiki/Project-Tutorial-CN)
 - [Projects](https://github.com/bytedance/web-bench/wiki/Projects)
