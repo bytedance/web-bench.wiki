@@ -37,7 +37,7 @@ rush eval
 
 In the development environment, configure parameters in `apps/eval/src/config.json5`:
 
-- loggerLevel: 'debug', get more information.
+- logLevel: 'debug', get more information.
 - projects: ['@web-bench/xxxx'], not process all projects.
 
 More see [Config Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters).
