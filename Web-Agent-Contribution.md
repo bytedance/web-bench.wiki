@@ -22,7 +22,7 @@ rush dev:eval
 │ │ │ ├─ schedule.ts
 ```
 
-The implementation of Web-agent refers to [Continue](https://github.com/continuedev/continue).
+The implementation of Web-Agent refers to [Continue](https://github.com/continuedev/continue).
 
 - agent:  **Agent entry**, process task description, file content, and error passed by the **Evaluator** into LLMs messages.
 - schedule: Provide WebAgent with scheduling capabilities to implement rate limiting based on each LLM's constraints.
