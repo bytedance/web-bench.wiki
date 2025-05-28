@@ -1,4 +1,4 @@
-# Evaluator Contribution
+# Web Agent Contribution
 ## 1. Prepare
 
 Dev env see [Installation]([](https://github.com/bytedance/web-bench?tab=readme-ov-file#-installation)).
