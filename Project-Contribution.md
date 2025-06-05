@@ -28,6 +28,7 @@ cd projects/new-project
 npm t # should be passed
 ```
 
+5. More project configuration see [Project Hierarchy](https://github.com/bytedance/web-bench/wiki/Project-Hierarchy).
 # 2. Design Project
 1. Plan the initial and final states of the project, as well as several key intermediate states.
 2. Sometimes it’s difficult to design everything in one step — you can first try 1 task, 3 tasks, or 5 tasks, and then go back to the previous step.

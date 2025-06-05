@@ -12,6 +12,8 @@ rush dev:eval
 
 ## 3. Web-Agent Guide
 
+Main structure of web-bench could see [Evaluator](https://github.com/bytedance/web-bench/wiki/Evaluator)
+
 ```
 ├─ tools
 │ ├─ bench-agent
