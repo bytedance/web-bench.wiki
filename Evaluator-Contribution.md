@@ -30,8 +30,8 @@ rush dev:eval
 
 - runner:
   - evaluator-runner:  **Evaluation entry**，the runner processes m*n project-runner (m: projects count, n: models count)
-  - project-runner: The runner processes tasks in sequence. Upon reaching the retry limit (2 attempts), it terminates. [Evaluation Workflow](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction#evaluation-workflow) Step 2 and Step 9.
-  - task-runner: The runner will call agent, rewrite files, init envs,build files, tests and retry. [Evaluation Workflow](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction#evaluation-workflow) Step 1 and Step 3-8.
+  - project-runner: The runner processes tasks in sequence. Upon reaching the retry limit (2 attempts), it terminates. [Evaluator-Workflow](https://github.com/bytedance/web-bench/wiki/Evaluator-Workflow) Step 2 and Step 9.
+  - task-runner: The runner will call agent, rewrite files, init envs,build files, tests and retry. [Evaluator-Workflow](https://github.com/bytedance/web-bench/wiki/Evaluator-Workflow) Step 1 and Step 3-8.
 
 - plugins:
   - In [Evaluation Workflow](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction#evaluation-workflow), each step is injected in the form of a Plugin, which includes both the plugin schedule and the specific implementation of each step plugin in [Evaluation Workflow](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction#evaluation-workflow). 

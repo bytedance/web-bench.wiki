@@ -12,3 +12,6 @@
 - [Project Tutorial](https://github.com/bytedance/web-bench/wiki/Project-Tutorial)
   - [中文](https://github.com/bytedance/web-bench/wiki/Project-Tutorial-CN)
 - [Projects](https://github.com/bytedance/web-bench/wiki/Projects)
+  - [Project Hierarchy](https://github.com/bytedance/web-bench/wiki/Project-Hierarchy)
+- [Evaluator](https://github.com/bytedance/web-bench/wiki/Evaluator)
+  - [Evaluator Workflow](https://github.com/bytedance/web-bench/wiki/Evaluator-Workflow)
