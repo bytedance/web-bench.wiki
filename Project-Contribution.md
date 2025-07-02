@@ -1,30 +1,19 @@
 # 1. Prepare
-1. Create a new project named `new-project`
+1. Git clone web bench
 ```bash
 git clone {forked-github-web-bench-repo}
 cd web-bench
-cp -r ./projects/project-template ./projects/new-project
 ```
 
-2. Modify `./projects/new-project/package.json`
-```json5
-"name": "@web-bench/new-project"
+2. run `rush new-project` to create new project
+```bash
+rush new-project
 ```
 
-3. Modify `./rush.json`
-``` json5
-"projects": [// ...
-  {
-    "packageName": "@web-bench/new-project",
-    "projectFolder": "projects/new-project"
-  }
-]
-```
-
-4. Run
+3. Run
 ```bash
 rush update
-cd projects/new-project
+cd projects/new-project-name
 npm t # should be passed
 ```
 
