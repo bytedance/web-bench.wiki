@@ -5,7 +5,7 @@ git clone {forked-github-web-bench-repo}
 cd web-bench
 ```
 
-2. run `rush new-project` to create new project
+2. Use `rush new-project` to create new project
 ```bash
 rush new-project
 ```
