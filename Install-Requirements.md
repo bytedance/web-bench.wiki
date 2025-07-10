@@ -7,7 +7,8 @@ You must have the following installed:
 
 #### For Mac
 
-Install the Xcode Command Line Tools standalone by running `xcode-select --install`
+Xcode Command Line Tools which will install clang, clang++, and make:
+- Install the Xcode Command Line Tools standalone by running `xcode-select --install`
 
 #### For Windows
 
