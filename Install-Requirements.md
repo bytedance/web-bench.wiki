@@ -21,3 +21,9 @@ You can read [node-gyp-on-windows](https://github.com/nodejs/node-gyp/blob/main/
 
 - make
 - A proper C/C++ compiler toolchain, like [GCC](https://gcc.gnu.org/)
+
+#### FAQ
+
+##### distutils not found
+
+Upgrade node-gyp to v10, see [distutils is removed in Python 3.12](https://github.com/nodejs/node-gyp/issues/2869)
