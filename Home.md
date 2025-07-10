@@ -1,4 +1,5 @@
 - [Installation](https://github.com/bytedance/web-bench?tab=readme-ov-file#-installation)
+  - [Requirements](https://github.com/bytedance/web-bench/wiki/Install-Requirements)
   - [Config](https://github.com/bytedance/web-bench/wiki/Config)
   - [Config-Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters)
   - [Custom-Agent](https://github.com/bytedance/web-bench/wiki/Custom-Agent)
