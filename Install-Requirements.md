@@ -5,9 +5,18 @@ You must have the following installed:
 2. [Python](https://www.python.org/downloads/) (Since some npm packages needs `node-gyp`. See node-gyp's [repo](https://github.com/nodejs/node-gyp) for Python version requirements.)
 
 
+#### For Mac
+
+Install the Xcode Command Line Tools standalone by running `xcode-select --install`
+
 #### For Windows
 
 Install Visual C++ Build Environment: 
 - For Visual Studio 2019 or later, use the **Desktop development with C++** workload from [Visual Studio Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community).
 
 You can read [node-gyp-on-windows](https://github.com/nodejs/node-gyp/blob/main/README.md#on-windows) for more details
+
+#### For Linux
+
+- make
+- A proper C/C++ compiler toolchain, like [GCC](https://gcc.gnu.org/)
