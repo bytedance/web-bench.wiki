@@ -13,7 +13,7 @@ Xcode Command Line Tools which will install clang, clang++, and make:
 ### For Windows
 
 Install Visual C++ Build Environment: 
-- For Visual Studio 2019 or later, use the **Desktop development with C++** workload from [Visual Studio Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community).
+- Install [Visual Studio Community 2022](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community), using the workload **"Desktop development with C++"** with its default selections. Select (or use Visual Studio Installer > Modify) to add Optional component **Windows 10 SDK**
 
 You can read [node-gyp-on-windows](https://github.com/nodejs/node-gyp/blob/main/README.md#on-windows) for more details
 
