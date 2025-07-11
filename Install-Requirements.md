@@ -27,6 +27,11 @@ Or Install Visual C++ Build Environment:
 - make
 - A proper C/C++ compiler toolchain, like [GCC](https://gcc.gnu.org/)
 
+If you are using ubuntu/debian, install build-essentials which contains c++ build tools/libs.
+```
+sudo apt install build-essential
+```
+
 ### FAQ
 
 #### distutils not found
