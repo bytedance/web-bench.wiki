@@ -12,7 +12,7 @@ Xcode Command Line Tools which will install clang, clang++, and make:
 
 ### For Windows
 
-[WSL](https://learn.microsoft.com/en-us/windows/wsl/install) (Windows Subsystem For Linux) is recommended for evaluation, since LLM will generate bash shell scripts in some projects (webpack, parcel, vite etc.)
+[WSL](https://learn.microsoft.com/en-us/windows/wsl/install) (Windows Subsystem For Linux) is highly recommended for evaluation, since LLM will generate bash shell scripts in some projects (webpack, parcel, vite etc.)
 
 ```
 wsl --install
