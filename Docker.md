@@ -4,8 +4,8 @@ Refer to the [Docker setup guide](https://docs.docker.com/engine/install/) for i
 
 Create a new empty folder, add **two files** in this folder:
 ```
-./docker-compose.yml
 ./config.json5
+./docker-compose.yml
 ```
 
 For `config.json5`, copy the json below and edit by [Config Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters):
