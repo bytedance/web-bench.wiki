@@ -34,6 +34,8 @@ Run docker-compose:
 docker compose up
 ```
 
+Evaluation Report will be generated under `./report/`
+
 
 ## Build
 
