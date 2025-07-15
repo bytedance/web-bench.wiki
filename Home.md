@@ -1,11 +1,11 @@
-- [Requirements](https://github.com/bytedance/web-bench/wiki/Install-Requirements)
-- [Installation](https://github.com/bytedance/web-bench?tab=readme-ov-file#-installation)
+- Configuration
   - [Config](https://github.com/bytedance/web-bench/wiki/Config)
   - [Config-Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters)
   - [Custom-Agent](https://github.com/bytedance/web-bench/wiki/Custom-Agent)
   - [Docker](https://github.com/bytedance/web-bench/wiki/Docker)
 - [Introduction](https://github.com/bytedance/web-bench/wiki/Web-Bench-Introduction) | [中文](https://github.com/bytedance/web-bench/wiki/Web-Bench-简介)
 - Contribution Guide
+  - [System Requirements](https://github.com/bytedance/web-bench/wiki/Install-Requirements)
   - [Project Contribution](https://github.com/bytedance/web-bench/wiki/Project-Contribution)
     - [Project Tutorial](https://github.com/bytedance/web-bench/wiki/Project-Tutorial) | [中文](https://github.com/bytedance/web-bench/wiki/Project-Tutorial-CN)
   - [Evaluator Contribution](https://github.com/bytedance/web-bench/wiki/Evaluator-Contribution)
