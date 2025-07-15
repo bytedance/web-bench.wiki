@@ -2,13 +2,13 @@ Refer to the [Docker setup guide](https://docs.docker.com/engine/install/) for i
 
 ## Evaluation Quick Start
 
-Create a new empty folder, add **two files** in this folder:
+1. Create a new empty folder, add **two files** in this folder:
 ```
 ./config.json5
 ./docker-compose.yml
 ```
 
-For `config.json5`, copy the json below and edit by [Config Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters):
+2. For `config.json5`, copy the json below and edit by [Config Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters):
 ```json5
 {
   "models": [
@@ -21,7 +21,7 @@ For `config.json5`, copy the json below and edit by [Config Parameters](https://
 }
 ```
 
-For `docker-compose.yml`, copy the yaml below and **set environment**
+3. For `docker-compose.yml`, copy the yaml below and **set environment**
 ```yaml
 services:
   web-bench:
@@ -36,25 +36,12 @@ services:
       # - ANTHROPIC_API_KEY=your_api_key
 ```
 
-Run docker-compose:
+4. Run docker-compose:
 ```bash
 docker compose up
 ```
 
-Evaluation Report will be generated under `./report/`
-
-
-## Build
-
-```bash
-docker build -f ./start.dockerfile -t web-bench .
-```
-
-## Usage
-
-```bash
-docker run -v $(pwd)/apps/eval/src/config.json5:/app/apps/eval/src/config.json5 -t web-bench
-```
+5. Evaluation Report will be generated under `./report/`
 
 ## Note
 The current mode only supports evaluation, not development.
