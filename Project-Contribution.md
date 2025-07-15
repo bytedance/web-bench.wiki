@@ -1,3 +1,5 @@
+Check [Installation](https://github.com/bytedance/web-bench/wiki/Installation) to install Web-Bench from source 
+
 # 1. Create new project
 
 1. Use `rush new-project` to create new project
