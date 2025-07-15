@@ -11,7 +11,13 @@ Create a new empty folder, add **two files** in this folder:
 For `config.json5`, copy the json below and edit by [Config Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters):
 ```json5
 {
-  "models": ["openai/gpt-4o"],
+  "models": [
+    "openai/gpt-4o", 
+    // You can add more models here
+    // "claude-sonnet-4-20250514"
+  ],
+  // Eval one project only
+  // "projects": ["@web-bench/react"]
 }
 ```
 
@@ -21,12 +27,13 @@ services:
   web-bench:
     image: maoyiweiebay777/web-bench:latest
     volumes:
-      # touch ./config.json5
       - ./config.json5:/app/apps/eval/src/config.json5
       - ./report:/app/apps/eval/report
     environment:
       # Add enviorment variables according to apps/src/model.json
       - OPENROUTER_API_KEY=your_api_key
+      # Add more model's key
+      # - ANTHROPIC_API_KEY=your_api_key
 ```
 
 Run docker-compose:
