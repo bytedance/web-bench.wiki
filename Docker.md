@@ -11,7 +11,7 @@ Create a new empty folder, add **two files** in this folder:
 For `config.json5`, copy the json below and edit by [Config Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters):
 ```json5
 {
-  "models": ["claude-3-5-sonnet-20241022", "openai/gpt-4o"],
+  "models": ["openai/gpt-4o"],
 }
 ```
 
