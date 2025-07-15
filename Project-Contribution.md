@@ -1,24 +1,43 @@
-# 1. Prepare
+# 1. Installation
 1. Git clone web bench
 ```bash
-git clone {forked-github-web-bench-repo}
-cd web-bench
+git clone https://github.com/bytedance/Web-Bench.git
+cd Web-Bench
 ```
 
-2. Use `rush new-project` to create new project
+2. Install pnpm, rush, playwright
+```
+npm i -g pnpm@9.12.0 @microsoft/rush@5.140.0 playwright@1.49.1
+npx playwright install
+```
+
+3. Install dependencies in monorepo
+```
+rush update
+```
+
+4. Build repos
+```
+rush build
+```
+
+# 2. Create new project
+
+1. Use `rush new-project` to create new project
 ```bash
 rush new-project
 ```
 
-3. Run
+2. Run
 ```bash
 rush update
 cd projects/new-project-name
 npm t # should be passed
 ```
 
-5. More project configuration see [Project Hierarchy](https://github.com/bytedance/web-bench/wiki/Project-Hierarchy).
-# 2. Design Project
+3. More project configuration see [Project Hierarchy](https://github.com/bytedance/web-bench/wiki/Project-Hierarchy).
+
+# 3. Design Project
 1. Plan the initial and final states of the project, as well as several key intermediate states.
 2. Sometimes it’s difficult to design everything in one step — you can first try 1 task, 3 tasks, or 5 tasks, and then go back to the previous step.
 3. Use `readme.md` as the Project Design Document. It is recommended to include: technical background, project background, [Feature Coverage](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md#dom-feature-coverage) and [Reference](#reference-guide). Refer to the [DOM readme](https://github.com/bytedance/web-bench/blob/main/projects/dom/readme.md) for an example.
