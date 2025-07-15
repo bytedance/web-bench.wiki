@@ -1,4 +1,7 @@
+Before install, check [Install Requirements](https://github.com/bytedance/web-bench/wiki/Install-Requirements)
+
 # 1. Installation
+
 1. Git clone web bench
 ```bash
 git clone https://github.com/bytedance/Web-Bench.git
