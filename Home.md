@@ -6,6 +6,7 @@
   - [Config](https://github.com/bytedance/web-bench/wiki/Config)
   - [Config-Parameters](https://github.com/bytedance/web-bench/wiki/Config-Parameters)
   - [Custom-Agent](https://github.com/bytedance/web-bench/wiki/Custom-Agent)
+    - [Agent-Server](https://github.com/bytedance/web-bench/wiki/Agent%E2%80%90Server)
 - Contribution Guide
   - [Project Contribution](https://github.com/bytedance/web-bench/wiki/Project-Contribution)
     - [Project Tutorial](https://github.com/bytedance/web-bench/wiki/Project-Tutorial) | [中文](https://github.com/bytedance/web-bench/wiki/Project-Tutorial-CN)
