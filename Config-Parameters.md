@@ -20,7 +20,7 @@
 ### Difference between AgentMode "local" and "http"
 
 - 'local': This mode has the basic capability to interact with LLM. It can specify the corresponding model in the `apps/eval/src/model.json`.
-- 'http': Through this mode, it calls the configured `agentEndPoint` to send a request to the custom Agent.
+- 'http': Through this mode, it calls the configured `agentEndPoint` to send a request to the custom Agent. You can read [Agent Server](https://github.com/bytedance/web-bench/wiki/Agent%E2%80%90Server) for more details.
 
 ### Add new model for evaluation
 
